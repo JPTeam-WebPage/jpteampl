@@ -7,6 +7,16 @@
 <title>Nieruchomości Lazurowe Wybrzeże | Polskie Biuro nieruchomości we Francji JP Team</title>
 <meta name="description" content="Polskie biuro nieruchomości we Francji. Oferty w Cannes, Nicei i Antibes – także spoza portali. Cały proces zakupu po polsku.">
 <link rel="canonical" href="https://jpteam.pl/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Nieruchomości Lazurowe Wybrzeże | Polskie Biuro nieruchomości we Francji JP Team">
+<meta property="og:description" content="Polskie biuro nieruchomości we Francji. Oferty w Cannes, Nicei i Antibes, także spoza portali. Cały proces zakupu po polsku.">
+<meta property="og:url" content="https://jpteam.pl/">
+<meta property="og:image" content="https://jpteam.pl/cannes.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@jpteam_pl">
+<meta name="twitter:title" content="Nieruchomości Lazurowe Wybrzeże | Polskie Biuro nieruchomości we Francji JP Team">
+<meta name="twitter:description" content="Polskie biuro nieruchomości we Francji. Oferty w Cannes, Nicei i Antibes, także spoza portali. Cały proces zakupu po polsku.">
+<meta name="twitter:image" content="https://jpteam.pl/cannes.jpg">
 <!-- DEMO v1 — wdraża wnioski audytu UI/UX z 25.08.2026. Nie dla produkcji bez przeglądu. -->
 <style>
   * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -329,7 +339,7 @@
   .process-step { display: grid; grid-template-columns: 48px 1fr; gap: 24px; padding: 32px 0; border-bottom: 1px solid var(--border); }
   .process-step:first-child { padding-top: 0; }
   .step-num { font-family: 'Montserrat', sans-serif; font-size: 26px; font-weight: 400; color: var(--text-light); line-height: 1; padding-top: 2px; }
-  .step-content h4 { font-family: 'Inter', sans-serif; font-size: 17px; font-weight: 500; margin-bottom: 10px; color: var(--text); }
+  .step-content h3, .step-content h4 { font-family: 'Inter', sans-serif; font-size: 17px; font-weight: 500; margin-bottom: 10px; color: var(--text); }
   .step-content p { font-size: 14px; color: var(--text-mid); line-height: 1.7; font-weight: 400; }
   .process-aside { background: var(--bg-warm); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; position: sticky; top: 100px; }
   .pa-photo { height: 180px; }
@@ -556,7 +566,7 @@
   <div class="hero-inner">
     <div class="hero-text">
       <span class="hero-cat rv">Nieruchomości · Lazurowe Wybrzeże</span>
-      <h1 class="opt-h1 rv">Znajdziemy Twój dom na <strong>Lazurowym Wybrzeżu</strong></h1>
+      <h1 class="opt-h1 rv">Znajdziemy dla Państwa mieszkanie lub dom na <strong>Lazurowym Wybrzeżu</strong></h1>
       <div class="opt-rule rv" aria-hidden="true"></div>
       <p class="opt-sub rv">Przeszukamy dla Państwa cały rynek, również oferty niepublikowane w portalach, i bezpiecznie przeprowadzimy przez cały zakup po polsku.</p>
       <div class="hero-ctas rv">
@@ -765,28 +775,28 @@
         <div class="process-step rv">
           <div class="step-num" aria-hidden="true">01</div>
           <div class="step-content">
-            <h4>Rozmowa wstępna</h4>
+            <h3>Rozmowa wstępna</h3>
             <p>Poznajemy Państwa oczekiwania, budżet i preferowane lokalizacje. Przygotowujemy wstępną selekcję ofert dopasowaną do Państwa potrzeb.</p>
           </div>
         </div>
         <div class="process-step rv">
           <div class="step-num" aria-hidden="true">02</div>
           <div class="step-content">
-            <h4>Selekcja i weryfikacja ofert</h4>
+            <h3>Selekcja i weryfikacja ofert</h3>
             <p>Przeszukujemy rynek i kontaktujemy się z agencjami w Państwa imieniu. Przedstawiamy oferty spełniające kryteria, wraz z podstawowymi informacjami o stanie prawnym i opłatach.</p>
           </div>
         </div>
         <div class="process-step rv">
           <div class="step-num" aria-hidden="true">03</div>
           <div class="step-content">
-            <h4>Wizytacja we Francji</h4>
+            <h3>Wizytacja we Francji</h3>
             <p>Organizujemy harmonogram wizyt tak, aby pobyt był jak najlepiej wykorzystany. Towarzyszymy podczas oglądania, pomagamy zadawać właściwe pytania i wybrać ofertę.</p>
           </div>
         </div>
         <div class="process-step rv">
           <div class="step-num" aria-hidden="true">04</div>
           <div class="step-content">
-            <h4>Negocjacje i finalizacja zakupu</h4>
+            <h3>Negocjacje i finalizacja zakupu</h3>
             <p>Uczestniczymy w negocjacjach cenowych i pilnujemy zapisów umowy. Proces notarialny prowadzi polskojęzyczny notariusz. Jesteśmy do dyspozycji również po podpisaniu dokumentów.</p>
           </div>
         </div>
@@ -899,6 +909,17 @@
         <input class="form-input" type="tel" id="c-phone" name="phone" autocomplete="tel" inputmode="tel" placeholder="+48 123 456 789">
         <label for="c-message">Czego Państwo szukają?</label>
         <textarea class="form-input" id="c-message" name="message" placeholder="Lokalizacja, typ nieruchomości, budżet, cel zakupu..." required></textarea>
+        <label for="c-source">Skąd Państwo o nas wiedzą? (opcjonalnie)</label>
+        <select class="form-input" id="c-source" name="source">
+          <option value="">Proszę wybrać</option>
+          <option value="Google">Wyszukiwarka Google</option>
+          <option value="ChatGPT / AI">ChatGPT lub inne AI</option>
+          <option value="YouTube">YouTube</option>
+          <option value="Instagram / Facebook">Instagram lub Facebook</option>
+          <option value="LinkedIn / X">LinkedIn lub X</option>
+          <option value="Polecenie">Polecenie</option>
+          <option value="Inne">Inne</option>
+        </select>
         <input type="text" id="c-website" name="website" style="position:absolute; left:-9999px; top:-9999px; height:0; width:0; opacity:0;" tabindex="-1" autocomplete="off" aria-hidden="true">
 
         <button type="submit" id="form-submit-btn" class="form-submit">Wyślij zapytanie</button>
@@ -972,17 +993,20 @@
         if (document.getElementById('c-website').value) return;
         if (Date.now() - formLoadedAt < 3000) { errorMsg.style.display = 'block'; errorMsg.textContent = 'Proszę chwilę odczekać przed wysłaniem formularza.'; return; }
         errorMsg.textContent = 'Wystąpił błąd podczas wysyłki. Proszę spróbować ponownie lub napisać bezpośrednio na slawek@jpteam.pl.';
+        var sourceEl = document.getElementById('c-source');
+        var sourceVal = sourceEl ? sourceEl.value : '';
+        var rawMsg = document.getElementById('c-message').value.trim();
         var templateParams = {
           name: document.getElementById('c-name').value.trim(),
           email: document.getElementById('c-email').value.trim(),
           phone: document.getElementById('c-phone').value.trim(),
-          message: document.getElementById('c-message').value.trim()
+          message: sourceVal ? (rawMsg + '\n\n[Źródło: ' + sourceVal + ']') : rawMsg
         };
         submitBtn.disabled = true; submitBtn.textContent = 'Wysyłanie…';
         successMsg.style.display = 'none'; errorMsg.style.display = 'none';
         emailjs.send('service_yxvh9rc', 'template_h9rxuma', templateParams)
           .then(function() {
-            plausible('Formularz wyslany', { props: { miejsce: 'homepage' } });
+            plausible('Formularz wyslany', { props: { miejsce: 'homepage', zrodlo: sourceVal || 'niepodane' } });
             successMsg.style.display = 'block'; form.reset();
             submitBtn.disabled = false; submitBtn.textContent = 'Wyślij zapytanie';
           })
@@ -1082,7 +1106,13 @@
       ],
       "knowsLanguage": ["pl", "fr", "en", "da"],
       "priceRange": "€300,000 – €1,000,000+",
-      "sameAs": []
+      "sameAs": [
+        "https://www.facebook.com/p/JPTeampl-100063712771741/",
+        "https://www.instagram.com/jpteam.pl/",
+        "https://www.linkedin.com/company/jpteam-riviera/",
+        "https://x.com/jpteam_pl",
+        "https://jpteam.eu"
+      ]
     },
     {
       "@type": "WebSite",
