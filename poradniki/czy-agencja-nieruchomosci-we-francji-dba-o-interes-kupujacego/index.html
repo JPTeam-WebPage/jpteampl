@@ -6,16 +6,16 @@
 <link rel="apple-touch-icon" sizes="180x180" href="/logo-navbar.png">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Agent kupującego (chasseur immobilier) vs agencja we Francji | JP Team</title>
+<title>Agent kupującego (chasseur immobilier) a agencja we Francji | JP Team</title>
 <meta name="description" content="Tradycyjna agencja we Francji działa na podstawie mandatu sprzedaży, natomiast agent kupującego na podstawie mandat de recherche. Różnice modeli, wynagrodzenie i zasady Loi Hoguet.">
 <link rel="canonical" href="https://jpteam.pl/poradniki/czy-agencja-nieruchomosci-we-francji-dba-o-interes-kupujacego">
 <meta property="og:type" content="article">
-<meta property="og:title" content="Agent kupującego (chasseur immobilier) vs agencja we Francji | JP Team">
+<meta property="og:title" content="Agent kupującego (chasseur immobilier) a agencja we Francji | JP Team">
 <meta property="og:description" content="Tradycyjna agencja we Francji działa na podstawie mandatu sprzedaży, natomiast agent kupującego na podstawie mandat de recherche. Różnice modeli, wynagrodzenie i zasady Loi Hoguet.">
 <meta property="og:url" content="https://jpteam.pl/poradniki/czy-agencja-nieruchomosci-we-francji-dba-o-interes-kupujacego">
 <meta property="og:image" content="https://jpteam.pl/nice.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Agent kupującego (chasseur immobilier) vs agencja we Francji | JP Team">
+<meta name="twitter:title" content="Agent kupującego (chasseur immobilier) a agencja we Francji | JP Team">
 <meta name="twitter:description" content="Tradycyjna agencja we Francji działa na podstawie mandatu sprzedaży, natomiast agent kupującego na podstawie mandat de recherche. Różnice modeli, wynagrodzenie i zasady Loi Hoguet.">
 <meta name="twitter:image" content="https://jpteam.pl/nice.jpg">
 <script type="application/ld+json">
@@ -28,7 +28,7 @@
       "description": "Tradycyjna agencja we Francji działa na podstawie mandatu sprzedaży, natomiast agent kupującego na podstawie mandat de recherche. Różnice modeli, wynagrodzenie i zasady Loi Hoguet.",
       "inLanguage": "pl",
       "datePublished": "2026-06-12",
-      "dateModified": "2026-12-02",
+      "dateModified": "2026-12-03",
       "image": "https://jpteam.pl/nice.jpg",
       "author": {
         "@type": "Person",
@@ -83,7 +83,7 @@
           "name": "Ile kosztuje agent kupującego (buyer's agent) we Francji?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Samodzielne honorarium wynosi orientacyjnie 2–5% ceny zakupu (często z minimum 7 000–10 000 EUR). Zgodnie z Loi Hoguet wynagrodzenie jest płatne wyłącznie przy podpisaniu aktu notarialnego — pobieranie zaliczek z góry jest zakazane. Możliwy jest również podział prowizji między pośrednikami (inter-agence), którego zasady określa umowa."
+            "text": "Samodzielne honorarium wynosi orientacyjnie 2–5% ceny zakupu (często z minimum 7 000–10 000 EUR). Zgodnie z Loi Hoguet wynagrodzenie jest płatne wyłącznie przy podpisaniu aktu notarialnego, a pobieranie zaliczek z góry jest zakazane. Możliwy jest również podział prowizji między pośrednikami (inter-agence), którego zasady określa umowa."
           }
         },
         {
@@ -165,7 +165,7 @@
     -webkit-font-smoothing: antialiased;
   }
 
-  /* NAV — wzorzec ze strony głównej; selektory zawężone do .nav-inner / .nav-mobile-menu,
+  /* NAV: wzorzec ze strony głównej; selektory zawężone do .nav-inner / .nav-mobile-menu,
      żeby style nie przeciekały do <nav class="toc"> */
   .site-nav { position: sticky; top: 0; background: #fff; z-index: 100; border-bottom: 1px solid var(--border); }
   .nav-inner { max-width: 1240px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; padding: 16px 48px; }
@@ -186,7 +186,7 @@
   .nav-mobile-menu a:last-child { border-bottom: none; }
   .nav-mobile-menu a:hover { color: var(--orange); }
 
-  /* ARTICLE LAYOUT — kolumna tekstu ~70 znaków na wiersz */
+  /* ARTICLE LAYOUT: kolumna tekstu ~70 znaków na wiersz */
   .article-hero {
     max-width: 920px;
     margin: 56px auto 0;
@@ -232,7 +232,7 @@
     margin-bottom: 20px;
   }
 
-  /* Meta artykułu — autor, data, czas czytania */
+  /* Meta artykułu: autor, data, czas czytania */
   .article-meta {
     display: flex;
     align-items: center;
@@ -367,8 +367,10 @@
   .data-table {
     width: 100%;
     border-collapse: collapse;
-    margin: 32px 0;
+    margin: 28px 0;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
     font-size: 15px;
+    color: #1a1a1a;
   }
 
   .data-table th {
@@ -376,10 +378,11 @@
     padding: 13px 14px;
     background: var(--bg-warm);
     color: var(--text);
-    font-size: 11px;
-    font-weight: 500;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0;
+    text-transform: none;
     border-bottom: 1px solid var(--border);
   }
 
@@ -388,15 +391,16 @@
     border-bottom: 1px solid var(--border);
     vertical-align: top;
     line-height: 1.6;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    color: #1a1a1a;
+    font-variant-numeric: tabular-nums;
   }
 
   .data-table tr:last-child td { border-bottom: none; }
-
-  .data-table .district { font-weight: 500; color: var(--text); }
-  .data-table .price { color: var(--text); font-weight: 500; font-variant-numeric: tabular-nums; }
-  .data-table .step { font-weight: 500; color: var(--text); }
-  .data-table .duration { color: var(--text); font-weight: 500; font-variant-numeric: tabular-nums; }
-  .data-table .desc { color: var(--text-light); font-size: 14px; }
+  .data-table td:first-child { font-weight: 500; color: var(--text); }
+  .data-table tr.total td { font-weight: 500; color: var(--text); border-top: 1px solid #d4d4d4; }
 
   /* Jeden styl boxu zamiast highlight-box + info-box */
   .info-box {
@@ -477,7 +481,7 @@
   }
   .article-cta .btn-cta:hover { background: var(--orange-dark); }
 
-  /* FAQ — akordeon na details/summary (wzorzec z home) */
+  /* FAQ: akordeon na details/summary (wzorzec z home) */
   .faq-list { margin: 32px 0; }
   .faq-item { border-bottom: 1px solid var(--border); }
   .faq-item:first-child { border-top: 1px solid var(--border); }
@@ -515,19 +519,12 @@
     color: var(--text);
     font-style: italic;
   }
-  .source-inline { font-size: 12px; color: var(--text-light); font-style: italic; margin: -12px 0 24px; line-height: 1.6; }
+  .source-inline { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 13px; color: var(--text-light); font-style: normal; margin: -12px 0 28px; line-height: 1.6; }
   .source-inline a { color: var(--text-light); }
 
-  .source-note {
-    font-size: 13px;
-    color: var(--text-light);
-    font-style: italic;
-    margin-top: 32px;
-    padding-top: 24px;
-    border-top: 1px solid var(--border);
-  }
+  .source-note { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 13px; color: var(--text-light); font-style: normal; margin-top: 32px; padding-top: 24px; border-top: 1px solid var(--border); line-height: 1.6; }
 
-  /* AUTOR — E-E-A-T */
+  /* AUTOR: E-E-A-T */
   .author-box {
     max-width: 920px;
     margin: 0 auto;
@@ -622,7 +619,7 @@
   .related-card .rel-link { font-size: 13px; font-weight: 500; color: var(--orange); }
   .related-card p { font-size: 15px; line-height: 1.6; color: var(--text-light); margin: 0; }
 
-  /* KONTAKT — wzorzec ze strony głównej */
+  /* KONTAKT: wzorzec ze strony głównej */
   .contact-section { background: #fff; border-top: 1px solid var(--border); padding: 80px 0; scroll-margin-top: 110px; }
   .contact-section-inner { max-width: 1240px; margin: 0 auto; padding: 0 48px; display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: start; }
   .contact-section-left h2 { font-family: 'Montserrat', sans-serif; font-size: clamp(26px, 3vw, 34px); font-weight: 500; color: var(--text); line-height: 1.25; margin-bottom: 20px; }
@@ -723,7 +720,7 @@
 <!-- NAV -->
 <nav class="site-nav">
   <div class="nav-inner">
-    <a href="/"><img src="/logo-navbar.png" alt="JP Team — Nieruchomości Lazurowe Wybrzeże" class="nav-logo-img"></a>
+    <a href="/"><img src="/logo-navbar.png" alt="JP Team: Nieruchomości Lazurowe Wybrzeże" class="nav-logo-img"></a>
     <ul>
       <li><a href="/oferty">Oferty</a></li>
       <li><a href="/poradniki">Poradniki</a></li>
@@ -787,15 +784,15 @@
       </tr>
     </thead>
     <tbody>
-      <tr><td class="district">Podstawa umowy</td><td class="desc">Zazwyczaj mandat de vente (ze sprzedającym)</td><td class="desc">Mandat de recherche (z nabywcą)</td></tr>
-      <tr><td class="district">Zakres ofert</td><td class="desc">Przede wszystkim własny portfel lub współpraca międzyagencyjna</td><td class="desc">Poszukiwanie na całym rynku (portale, różne agencje, notariusze, oferty niepublikowane)</td></tr>
-      <tr><td class="district">Prowizja orientacyjna</td><td class="price">3–8% (zwykle związana ze sprzedażą konkretnej oferty)</td><td class="price">2–5% lub podział prowizji między pośrednikami (inter-agence)</td></tr>
-      <tr><td class="district">Opłaty przed aktem</td><td class="desc">0 EUR (zakazane przez Loi Hoguet)</td><td class="desc">0 EUR (zakazane przez Loi Hoguet)</td></tr>
-      <tr><td class="district">Wsparcie po stronie nabywcy</td><td class="desc">Ustawowy obowiązek informacyjny wobec obu stron (devoir de conseil)</td><td class="desc">Wyszukiwanie pod kryteria nabywcy, analiza cen (DVF), dokumentacji i wsparcie w negocjacjach</td></tr>
+      <tr><td>Podstawa umowy</td><td>Zazwyczaj mandat de vente (ze sprzedającym)</td><td>Mandat de recherche (z nabywcą)</td></tr>
+      <tr><td>Zakres ofert</td><td>Przede wszystkim własny portfel lub współpraca międzyagencyjna</td><td>Poszukiwanie na całym rynku (portale, różne agencje, notariusze, oferty niepublikowane)</td></tr>
+      <tr><td>Prowizja orientacyjna</td><td>3–8% (zwykle związana ze sprzedażą konkretnej oferty)</td><td>2–5% lub podział prowizji między pośrednikami (inter-agence)</td></tr>
+      <tr><td>Opłaty przed aktem</td><td>0 EUR (zakazane przez Loi Hoguet)</td><td>0 EUR (zakazane przez Loi Hoguet)</td></tr>
+      <tr><td>Wsparcie po stronie nabywcy</td><td>Ustawowy obowiązek informacyjny wobec obu stron (devoir de conseil)</td><td>Wyszukiwanie pod kryteria nabywcy, analiza cen (DVF), dokumentacji i wsparcie w negocjacjach</td></tr>
     </tbody>
   </table>
   </div>
-  <p class="source-inline">Źródła: <a href="https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000512228" target="_blank" rel="noopener">Légifrance — Loi n° 70-9 (Loi Hoguet)</a>; <a href="https://www.service-public.fr/professionnels-entreprises/vosdroits/F32994" target="_blank" rel="noopener">Service-Public.fr (Carte professionnelle T)</a>; <a href="https://www.economie.gouv.fr/particuliers/gerer-mon-argent/investir-dans-limmobilier/comment-acheter-un-bien-immobilier-distance" target="_blank" rel="noopener">economie.gouv.fr</a>.</p>
+  <p class="source-inline">Źródła: <a href="https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000512228" target="_blank" rel="noopener">Légifrance: Loi n° 70-9 (Loi Hoguet)</a>; <a href="https://www.service-public.fr/professionnels-entreprises/vosdroits/F32994" target="_blank" rel="noopener">Service-Public.fr (Carte professionnelle T)</a>; <a href="https://www.economie.gouv.fr/particuliers/gerer-mon-argent/investir-dans-limmobilier/comment-acheter-un-bien-immobilier-distance" target="_blank" rel="noopener">economie.gouv.fr</a>.</p>
 
   <h2 id="dla-kogo">Dla kogo pracuje agencja sprzedająca nieruchomość?</h2>
 
@@ -803,7 +800,7 @@
 
   <h2 id="prowizja">Kto płaci prowizję i ile ona wynosi?</h2>
 
-  <p>Wysokość prowizji we Francji nie jest sztywno regulowana — wynosi orientacyjnie 3–8% ceny (przy tańszych lokalach czasem do 10%) i zazwyczaj maleje procentowo wraz ze wzrostem wartości nieruchomości. W ogłoszeniach z oznaczeniem <strong>FAI</strong> (<em>frais d'agence inclus</em>) prowizja jest wliczona w cenę ofertową, więc ekonomicznie ponosi ją nabywca.</p>
+  <p>Wysokość prowizji we Francji nie jest sztywno regulowana. Wynosi orientacyjnie 3–8% ceny (przy tańszych lokalach czasem do 10%) i zazwyczaj maleje procentowo wraz ze wzrostem wartości nieruchomości. W ogłoszeniach z oznaczeniem <strong>FAI</strong> (<em>frais d'agence inclus</em>) prowizja jest wliczona w cenę ofertową, więc ekonomicznie ponosi ją nabywca.</p>
 
   <p>Jeżeli w umowie prowizja jest formalnie przypisana po stronie nabywcy (<em>honoraires à la charge de l'acquéreur</em>), koszty notarialne (<em>frais de notaire</em>) nalicza się od ceny netto sprzedającego, bez prowizji. Przy nieruchomości za 200&nbsp;000&nbsp;EUR i prowizji 20&nbsp;000&nbsp;EUR obniża to opłaty notarialne o ok. 1&nbsp;600&nbsp;EUR.</p>
 
@@ -821,18 +818,18 @@
       </tr>
     </thead>
     <tbody>
-      <tr><td class="district">Poszukiwania równoległe</td><td class="desc">Dozwolone, także kilku pośredników naraz</td><td class="desc">Zakazane — jeden pośrednik</td></tr>
-      <tr><td class="district">Gdy nabywca sam znajdzie ofertę</td><td class="desc">Honorarium nienależne</td><td class="desc">Honorarium należne w okresie umowy</td></tr>
-      <tr><td class="district">Orientacyjna stawka</td><td class="price">3,5–5%</td><td class="price">2–3,5%</td></tr>
+      <tr><td>Poszukiwania równoległe</td><td>Dozwolone, także kilku pośredników naraz</td><td>Zakazane (jeden pośrednik)</td></tr>
+      <tr><td>Gdy nabywca sam znajdzie ofertę</td><td>Honorarium nienależne</td><td>Honorarium należne w okresie umowy</td></tr>
+      <tr><td>Orientacyjna stawka</td><td>3,5–5%</td><td>2–3,5%</td></tr>
     </tbody>
   </table>
   </div>
 
-  <p>Na Lazurowym Wybrzeżu często stosowany jest również podział prowizji między pośrednikami (<em>inter-agence</em>). W większości transakcji JP Team rozlicza wynagrodzenie z prowizji agencji reprezentującej sprzedającego, dzięki czemu nabywca nie ponosi dodatkowego kosztu ponad cenę ofertową — szczegółowe zasady rozliczenia są każdorazowo zapisane w umowie przed rozpoczęciem współpracy.</p>
+  <p>Na Lazurowym Wybrzeżu często stosowany jest również podział prowizji między pośrednikami (<em>inter-agence</em>). W większości transakcji JP Team rozlicza wynagrodzenie z prowizji agencji reprezentującej sprzedającego, dzięki czemu nabywca nie ponosi osobnego kosztu ponad cenę ofertową. Szczegółowe zasady rozliczenia są każdorazowo zapisane w umowie przed rozpoczęciem współpracy.</p>
 
   <h2 id="off-market">Dostęp do ofert niepublikowanych (off-market)</h2>
 
-  <p>Część właścicieli sprzedaje nieruchomości bez publikowania ogłoszeń na portalach. Oferta niepublikowana nie jest jednak automatycznie okazją cenową — brak publicznej konkurencji potrafi skłaniać sprzedającego do zawyżenia ceny. Każdą ofertę należy zweryfikować względem rzeczywistych cen transakcyjnych w rządowej bazie <a href="https://app.dvf.etalab.gouv.fr/" target="_blank" rel="noopener">DVF (data.gouv.fr)</a>.</p>
+  <p>Część właścicieli sprzedaje nieruchomości bez publikowania ogłoszeń na portalach. Oferta niepublikowana nie jest jednak automatycznie okazją cenową, ponieważ brak publicznej konkurencji potrafi skłaniać sprzedającego do zawyżenia ceny. Każdą ofertę należy zweryfikować względem rzeczywistych cen transakcyjnych w rządowej bazie <a href="https://app.dvf.etalab.gouv.fr/" target="_blank" rel="noopener">DVF (data.gouv.fr)</a>.</p>
 
   <h2 id="bledy">Błędy i pułapki przy wyborze pośrednika</h2>
 
@@ -859,7 +856,7 @@
     </details>
     <details class="faq-item">
       <summary class="faq-q">Ile kosztuje agent kupującego (buyer's agent) we Francji?</summary>
-      <p class="faq-a">Samodzielne honorarium wynosi orientacyjnie 2–5% ceny zakupu (często z minimum 7&nbsp;000–10&nbsp;000&nbsp;EUR). Zgodnie z <em>Loi Hoguet</em> wynagrodzenie jest płatne wyłącznie przy podpisaniu aktu notarialnego — pobieranie zaliczek z góry jest zakazane. Możliwy jest również podział prowizji między pośrednikami (<em>inter-agence</em>), którego zasady określa umowa.</p>
+      <p class="faq-a">Samodzielne honorarium wynosi orientacyjnie 2–5% ceny zakupu (często z minimum 7&nbsp;000–10&nbsp;000&nbsp;EUR). Zgodnie z <em>Loi Hoguet</em> wynagrodzenie jest płatne wyłącznie przy podpisaniu aktu notarialnego, a pobieranie zaliczek z góry jest zakazane. Możliwy jest również podział prowizji między pośrednikami (<em>inter-agence</em>), którego zasady określa umowa.</p>
     </details>
     <details class="faq-item">
       <summary class="faq-q">Czy agencja nieruchomości we Francji ma obowiązki wobec nabywcy?</summary>
@@ -876,7 +873,7 @@
   </div>
 
   <p class="source-note">
-    <strong>Źródła:</strong> <a href="https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000512228" target="_blank" rel="noopener">Légifrance (Loi n° 70-9 — Loi Hoguet)</a>; <a href="https://www.service-public.fr/professionnels-entreprises/vosdroits/F32994" target="_blank" rel="noopener">Service-Public.fr (Carte professionnelle)</a>; <a href="https://www.economie.gouv.fr/particuliers/gerer-mon-argent/investir-dans-limmobilier/comment-acheter-un-bien-immobilier-distance" target="_blank" rel="noopener">economie.gouv.fr</a>; <a href="https://app.dvf.etalab.gouv.fr/" target="_blank" rel="noopener">DVF (data.gouv.fr)</a>. Aktualizacja: grudzień 2026.
+    <strong>Źródła:</strong> <a href="https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000512228" target="_blank" rel="noopener">Légifrance (Loi n° 70-9, Loi Hoguet)</a>; <a href="https://www.service-public.fr/professionnels-entreprises/vosdroits/F32994" target="_blank" rel="noopener">Service-Public.fr (Carte professionnelle)</a>; <a href="https://www.economie.gouv.fr/particuliers/gerer-mon-argent/investir-dans-limmobilier/comment-acheter-un-bien-immobilier-distance" target="_blank" rel="noopener">economie.gouv.fr</a>; <a href="https://app.dvf.etalab.gouv.fr/" target="_blank" rel="noopener">DVF (data.gouv.fr)</a>. Aktualizacja: grudzień 2026.
   </p>
 
 </div>
@@ -918,7 +915,7 @@
     <div>
       <div class="oc-eyebrow">Oferty JP Team</div>
       <h2>Nieruchomości na sprzedaż na Lazurowym Wybrzeżu</h2>
-      <p>Aktualne oferty JP Team — od kawalerki w Sainte-Maxime po prowansalską willę z basenem w Var. Szukają Państwo czegoś innego? Przeszukamy cały rynek.</p>
+      <p>Aktualne oferty JP Team, od kawalerki w Sainte-Maxime po prowansalską willę z basenem w Var. Szukają Państwo czegoś innego? Przeszukamy cały rynek.</p>
     </div>
     <a href="/oferty" class="offers-cta-btn">Zobacz nieruchomości na sprzedaż</a>
   </div>
