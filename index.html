@@ -318,7 +318,7 @@
   .yt-card .yt-caption { position: absolute; top: 50%; left: 92px; right: 20px; transform: translateY(-50%); color: #fff; font-size: 16px; font-weight: 500; line-height: 1.45; }
 
   /* WYRÓŻNIKI — ikony zamiast numerów */
-  .differentiators { padding: 96px 0; background: var(--bg-warm); }
+  .differentiators { padding: 96px 0; background: var(--bg); }
   .differentiators h2 { font-family: 'Montserrat', sans-serif; font-size: clamp(28px, 3vw, 40px); font-weight: 500; margin-bottom: 12px; line-height: 1.2; }
   .diff-intro { font-size: 16px; color: var(--text-mid); max-width: 560px; margin-bottom: 64px; font-weight: 400; line-height: 1.7; }
   .diff-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
@@ -335,7 +335,7 @@
   .diff-card .diff-note { margin-top: 16px; font-size: 13px; color: var(--text-light); line-height: 1.6; padding-top: 16px; border-top: 1px solid var(--border); }
 
   /* PROCES */
-  .process { padding: 96px 0; background: var(--bg); }
+  .process { padding: 96px 0; background: var(--bg-warm); }
   .process h2 { font-family: 'Montserrat', sans-serif; font-size: clamp(28px, 3vw, 40px); font-weight: 500; margin-bottom: 12px; text-wrap: balance; }
   .process-intro { font-size: 16px; color: var(--text-mid); max-width: 520px; margin-bottom: 64px; font-weight: 400; line-height: 1.7; }
   .process-layout { display: grid; grid-template-columns: 3fr 2fr; gap: 80px; align-items: start; }
@@ -344,7 +344,7 @@
   .step-num { font-family: 'Montserrat', sans-serif; font-size: 26px; font-weight: 400; color: var(--text-light); line-height: 1; padding-top: 2px; }
   .step-content h3, .step-content h4 { font-family: 'Inter', sans-serif; font-size: 17px; font-weight: 500; margin-bottom: 10px; color: var(--text); }
   .step-content p { font-size: 14px; color: var(--text-mid); line-height: 1.7; font-weight: 400; }
-  .process-aside { background: var(--bg-warm); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; position: sticky; top: 100px; }
+  .process-aside { background: var(--bg); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; position: sticky; top: 100px; }
   .pa-photo { height: 180px; }
   .pa-photo img { width: 100%; height: 100%; object-fit: cover; object-position: center 35%; display: block; }
   .pa-body { padding: 34px 36px 38px; }
@@ -410,7 +410,7 @@
   .form-message--error { background: #fff5f5; border: 1px solid #f4a0a0; color: #8b2020; }
 
   /* FAQ */
-  .faq { padding: 96px 0; background: var(--bg-warm); }
+  .faq { padding: 96px 0; background: var(--bg); }
   .faq h2 { font-family: 'Montserrat', sans-serif; font-size: clamp(28px, 3vw, 40px); font-weight: 500; margin-bottom: 56px; }
   .faq-list { max-width: 760px; }
   .faq-item { border-bottom: 1px solid var(--border); }
@@ -685,54 +685,6 @@
   </div>
 </section>
 
-<!-- AKTUALNE OFERTY -->
-<section class="home-offers">
-  <div class="section-inner">
-    <h2 class="rv">Mieszkania i domy aktualnie na sprzedaż</h2>
-    <p class="ho-sub rv">Poniżej oferty wyłącznościowe naszej agencji. Jeśli szukają Państwo czegoś innego, prosimy o wiadomość, dobierzemy oferty i pomożemy wybrać tę właściwą.</p>
-    <div class="offers-grid" data-stagger>
-      <a class="offer-card rv" href="/oferty/apartament-nicea-cimiez">
-        <div class="offer-card-img">
-          <img src="/oferty/apartament-nicea-cimiez/zdjecie-1.jpg" alt="Apartament z tarasem w Nicei, Cimiez" loading="lazy">
-          <span class="offer-card-pill">Nicea</span>
-        </div>
-        <div class="offer-card-body">
-          <p class="oc-loc">Cimiez · Nicea</p>
-          <h3>Trzypokojowy apartament z tarasem 11 m²</h3>
-          <p class="oc-meta">75 m² · 3 pokoje · renowacja 2025</p>
-          <p class="oc-price">465 000 €</p>
-        </div>
-      </a>
-      <a class="offer-card rv" href="/oferty/apartament-sainte-maxime-widok-morze">
-        <div class="offer-card-img">
-          <img src="/oferty/apartament-sainte-maxime-widok-morze/zdjecie-1.jpg" alt="Apartament z widokiem na morze, Sainte-Maxime" loading="lazy">
-          <span class="offer-card-pill">Sainte-Maxime</span>
-        </div>
-        <div class="offer-card-body">
-          <p class="oc-loc">Centrum · Sainte-Maxime</p>
-          <h3>Apartament z widokiem na zatokę Saint-Tropez</h3>
-          <p class="oc-meta">63 m² · taras 15 m² · ostatnie piętro</p>
-          <p class="oc-price">469 000 €</p>
-        </div>
-      </a>
-      <a class="offer-card rv" href="/oferty/apartament-frejus">
-        <div class="offer-card-img">
-          <img src="/oferty/apartament-frejus/zdjecie-1.jpg" alt="Apartament z tarasem dachowym, Fréjus" loading="lazy">
-          <span class="offer-card-pill">Fréjus</span>
-        </div>
-        <div class="offer-card-body">
-          <p class="oc-loc">Centrum · Fréjus</p>
-          <h3>Czteropokojowy apartament z tarasem dachowym 28 m²</h3>
-          <p class="oc-meta">85 m² · 4 pokoje · garaż</p>
-          <p class="oc-price">425 000 €</p>
-        </div>
-      </a>
-    </div>
-    <div class="ho-more rv">
-      <a href="/oferty" class="btn-primary">Zobacz wszystkie oferty</a>
-    </div>
-  </div>
-</section>
 
 <!-- WYRÓŻNIKI: ikony zamiast numerów -->
 <section class="differentiators">
@@ -825,36 +777,6 @@
   </div>
 </section>
 
-<!-- LOKALIZACJE -->
-<section class="locations">
-  <div class="section-inner">
-    <h2 class="rv">Nieruchomości na Lazurowym Wybrzeżu i w Prowansji</h2>
-    <p class="locations-sub rv">Prowadzimy transakcje na całym obszarze Riwiery Francuskiej oraz Prowansji. Poniżej 3 główne lokalizacje.</p>
-    <div class="locations-grid" data-stagger>
-      <a href="/poradniki/cannes-nieruchomosci-inwestycje" class="loc-card rv">
-        <div class="loc-img cannes"><span class="loc-name">Cannes</span></div>
-        <div class="loc-body">
-          <p>Apartamenty przy Croisette, wille w spokojniejszych dzielnicach oraz nieruchomości pod wynajem sezonowy.</p>
-          <span class="loc-more">Czytaj przewodnik →</span>
-        </div>
-      </a>
-      <a href="/poradniki/nice-nieruchomosci-inwestycje" class="loc-card rv">
-        <div class="loc-img nice"><span class="loc-name">Nicea</span></div>
-        <div class="loc-body">
-          <p>Największe miasto regionu, z lotniskiem i dobrą komunikacją. Świetne miejsce dla inwestycji pod wynajem i drugiego domu.</p>
-          <span class="loc-more">Czytaj przewodnik →</span>
-        </div>
-      </a>
-      <a href="/oferty" class="loc-card rv">
-        <div class="loc-img provence"><span class="loc-name">Prowansja</span></div>
-        <div class="loc-body">
-          <p>Domy i mieszkania w mniejszych miastach regionu: spokój, bliskość morza i rozsądne ceny z dala od turystów.</p>
-          <span class="loc-more">Zapytaj o Prowansję →</span>
-        </div>
-      </a>
-    </div>
-  </div>
-</section>
 
 <!-- FAQ -->
 <section class="faq">
@@ -871,7 +793,7 @@
       </details>
       <details class="faq-item">
         <summary class="faq-q">Jak wygląda proces zakupu domu w Cannes lub Nicei?</summary>
-        <p class="faq-a">Całość trwa zazwyczaj 3 miesiące: znalezienie nieruchomości i negocjacja ceny, umowa przedwstępna u notariusza (zadatek 5–10%), 10-dniowy okres refleksji, a następnie akt notarialny i przekazanie kluczy.</p>
+        <p class="faq-a">Całość trwa zazwyczaj 3 miesiące: znalezienie nieruchomości i negocjacja ceny, umowa przedwstępna u notariusza (zadatek 5–10%), 10-dniowy okres refleksji, a następnie akt notarialny i przekazanie kluczy. Więcej o rynku w przewodnikach po <a href="/poradniki/cannes-nieruchomosci-inwestycje">Cannes</a> i <a href="/poradniki/nice-nieruchomosci-inwestycje">Nicei</a>.</p>
       </details>
       <details class="faq-item">
         <summary class="faq-q">Jakie są całkowite koszty zakupu i utrzymania?</summary>
@@ -1156,7 +1078,7 @@
           "name": "Jak wygląda proces zakupu domu w Cannes lub Nicei?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Całość trwa zazwyczaj 3 miesiące: znalezienie nieruchomości i negocjacja ceny, umowa przedwstępna u notariusza (zadatek 5–10%), 10-dniowy okres refleksji, a następnie akt notarialny i przekazanie kluczy."
+            "text": "Całość trwa zazwyczaj 3 miesiące: znalezienie nieruchomości i negocjacja ceny, umowa przedwstępna u notariusza (zadatek 5–10%), 10-dniowy okres refleksji, a następnie akt notarialny i przekazanie kluczy. Więcej o rynku w przewodnikach po Cannes i Nicei."
           }
         },
         {
