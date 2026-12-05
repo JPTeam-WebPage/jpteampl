@@ -308,6 +308,10 @@
   .license-badge .lb-nums { font-size: 16px; color: var(--text-mid); margin-top: 6px; line-height: 1.6; }
   .license-badge .lb-note { font-size: 16px; color: var(--text-light); margin-top: 6px; line-height: 1.5; }
   .about-img { width: 100%; height: 100%; min-height: 400px; object-fit: cover; object-position: center 20%; border-radius: 8px; display: block; max-width: 100%; outline: 1px solid rgba(0,0,0,0.1); }
+  .about-duo { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; outline: none; height: auto; }
+  .about-person { position: relative; margin: 0; border-radius: 8px; overflow: hidden; outline: 1px solid rgba(0,0,0,0.1); }
+  .about-person img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 25%; display: block; }
+  .about-person figcaption { position: absolute; left: 12px; bottom: 12px; font-size: 16px; font-weight: 500; line-height: 1; color: var(--text); background: rgba(255,255,255,0.92); padding: 8px 14px; border-radius: 999px; }
   .yt-card { display: block; position: relative; min-height: 150px; border-radius: 8px; overflow: hidden; text-decoration: none; }
   .yt-card img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; filter: brightness(0.65); transition: filter 0.2s; }
   .yt-card:hover img { filter: brightness(0.8); }
@@ -607,7 +611,16 @@
         </div>
         <span class="lb-check" aria-hidden="true">✓</span>
     </div>
-    <img src="./slawomir-skomial-jpteam.webp" alt="Sławomir Skomiał — JP Team, nieruchomości Lazurowe Wybrzeże" class="about-img rv" loading="lazy" width="900" height="675">
+    <div class="about-img about-duo rv">
+      <figure class="about-person">
+        <img src="./michal-skomial-jpteam-portret.webp" alt="Michał Skomiał, JP Team" loading="lazy" width="720" height="1220">
+        <figcaption>Michał</figcaption>
+      </figure>
+      <figure class="about-person">
+        <img src="./slawomir-skomial-jpteam-portret.webp" alt="Sławomir Skomiał, JP Team, nieruchomości Lazurowe Wybrzeże" loading="lazy" width="720" height="1220">
+        <figcaption>Sławomir</figcaption>
+      </figure>
+    </div>
       <a href="https://www.youtube.com/watch?v=NyVpvO0b0-Q&t=42s" target="_blank" rel="noopener" class="yt-card rv" onclick="plausible('Click YouTube')">
         <img src="https://img.youtube.com/vi/NyVpvO0b0-Q/hqdefault.jpg" alt="Wywiad — rynek nieruchomości na Lazurowym Wybrzeżu" loading="lazy">
         <svg class="yt-play" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
