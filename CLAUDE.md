@@ -9,9 +9,9 @@
 
 ### Deploy preview (draft branch)
 
-Po każdym `git push origin draft` — triggeruj deploy hook:
+Po każdym `git push origin draft` — triggeruj deploy hook (URL trzymany poza repo w `JP Team Strona i Web/vercel-deploy-hook.txt`, nie wpisuj go do repo — wszystko z repo jest publiczne na jpteam.pl):
 ```bash
-curl -X POST "https://api.vercel.com/v1/integrations/deploy/prj_DtTW60yv2BKfkO7ynnOKPu0HdT7M/8BYxt6J2V7"
+curl -X POST "$(cat "../vercel-deploy-hook.txt")"
 ```
 
 Preview URL (gotowe ~1-2 min po curl):
@@ -57,7 +57,7 @@ Po każdej zmianie którą chcesz zobaczyć na mobile/preview:
 git add [pliki]
 git commit -m "opis"
 git push origin draft
-curl -X POST "https://api.vercel.com/v1/integrations/deploy/prj_DtTW60yv2BKfkO7ynnOKPu0HdT7M/8BYxt6J2V7"
+curl -X POST "$(cat "../vercel-deploy-hook.txt")"
 ```
 
 Preview gotowy ~1-2 min pod:
