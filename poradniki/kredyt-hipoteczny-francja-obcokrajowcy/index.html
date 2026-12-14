@@ -984,6 +984,7 @@
         <label for="c-message">Wiadomość</label>
         <textarea id="c-message" name="message" placeholder="Pytanie dotyczące kredytu lub zakupu..." required></textarea>
 
+        <input type="text" id="c-website" name="website" style="position:absolute; left:-9999px; top:-9999px; height:0; width:0; opacity:0;" tabindex="-1" autocomplete="off" aria-hidden="true">
         <button type="submit" id="form-submit-btn" class="form-submit">Wyślij zapytanie</button>
         <p class="form-note">Wysyłając formularz akceptują Państwo <a href="/polityka-prywatnosci">Politykę Prywatności</a></p>
         <div id="form-success" class="form-message form-message--success" style="display:none;">Dziękujemy za wiadomość. Odpowiemy w ciągu 24 godzin.</div>
@@ -1001,7 +1002,7 @@
           if(form) {
             form.addEventListener('submit', function(e) {
               e.preventDefault();
-              if (document.getElementById('c-website').value) return;
+              var hp = document.getElementById('c-website'); if (hp && hp.value) return;
               if (Date.now() - formLoadedAt < 3000) { errorMsg.style.display = 'block'; errorMsg.textContent = 'Proszę chwilę odczekać przed wysłaniem formularza.'; return; }
               errorMsg.textContent = 'Wystąpił błąd podczas wysyłki. Proszę spróbować ponownie lub napisać bezpośrednio na slawek@jpteam.pl.';
               var templateParams = {
