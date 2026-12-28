@@ -102,57 +102,24 @@ blockquote{color:var(--head);text-wrap:pretty}
 .sheet li:last-child{padding-bottom:0}
 .found{color:var(--head);font-weight:500;margin-block:4px}
 mark{background:#FFD9CB;color:inherit;padding:1px 2px;border-radius:4px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
-.sheet-link{display:inline-block;margin-top:24px;padding-block:8px;font-weight:500;color:var(--head)}
 
 .tabs{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:32px}
 .tab{min-height:56px;padding:12px 24px;border:1px solid var(--field);border-radius:999px;background:#fff;color:var(--head);font:400 18px/1.4 var(--fb);cursor:pointer;transition:transform .14s var(--ease)}
 .tab:active{transform:scale(.98)}
 .tab[aria-selected=true],.tab[aria-pressed=true]{border-color:var(--head);box-shadow:inset 0 0 0 1px var(--head);font-weight:500}
-/* Sample report: every row uses one grid, topic on the left and answer on the right */
-#h-report{max-width:none}
-.row{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:24px 72px;align-items:start;padding-block:48px;border-top:1px solid var(--line)}
-.row:first-child{border-top:0;padding-top:8px}
-.row h3+.small{margin-top:8px}
-.row.last{padding-block:0;border-top:0}
-.row.last .btn{grid-column:2;justify-self:start}
-.aerial{position:relative;border-radius:16px;overflow:hidden;background:#eee}
-.aerial img{width:100%}
-figcaption{margin-top:8px;color:var(--muted)}
-.pin{position:absolute;width:16px;height:16px;margin:-8px 0 0 -8px;border-radius:50%;background:#fff;border:4px solid var(--head)}
-.pin.hot{border-color:var(--orange)}
-.pin b{position:absolute;white-space:nowrap;background:#fff;color:var(--head);font:500 16px/1.5 var(--fb);padding:4px 12px;border-radius:999px}
-.pin .up{bottom:18px;left:-12px}
-.pin .down{top:18px;right:-12px}
-.facts{display:flex;flex-wrap:wrap;gap:16px 48px;margin-block:16px 24px;font-variant-numeric:tabular-nums}
-.facts dt,.findings dt{color:var(--muted)}
-.facts dd{color:var(--head);font-weight:500}
-.facts~p+p{margin-top:12px}
-.verdict{font:400 32px/1.3 var(--fh);letter-spacing:-.01em;color:var(--head);max-width:24ch;margin-bottom:12px;text-wrap:balance}
-.scale{position:relative;margin-block:32px;padding-block:64px;font-variant-numeric:tabular-nums}
-.tag{position:absolute;bottom:0;transform:translateX(-50%);text-align:center;white-space:nowrap;font-size:16px;line-height:1.5;color:var(--muted)}
-.tag b{display:block;font-weight:500;color:var(--head)}
-.tag.top{top:0;bottom:auto}
-.tag.low{left:0;transform:none;text-align:start}
-.tag.high{right:0;transform:none;text-align:end}
-.bar{position:relative;height:12px;border-radius:999px;background:var(--line)}
-.bar i{position:absolute;display:block}
-.band{top:0;bottom:0;background:#FFC9B5}
-.med{top:-6px;bottom:-6px;width:3px;margin-left:-1px;background:var(--head)}
-.ask{top:-6px;width:24px;height:24px;margin-left:-12px;border-radius:50%;background:var(--orange);border:3px solid #fff;box-shadow:0 0 0 1px var(--head)}
-summary{display:inline-block;padding-block:10px;font-weight:500;color:var(--head);text-decoration:underline;text-underline-offset:4px;cursor:pointer;list-style:none}
-summary::-webkit-details-marker{display:none}
-.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-.sales{width:100%;border-collapse:collapse;margin-top:8px;font-variant-numeric:tabular-nums}
-.sales th,.sales td{text-align:end;padding:8px 0;border-top:1px solid var(--line);font-weight:400;white-space:nowrap}
-.sales thead th{border-top:0;color:var(--muted)}
-.sales th:first-child,.sales td:first-child{text-align:start}
-.findings>div{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,5fr);gap:4px 24px;padding-block:20px;border-top:1px solid var(--line)}
-.findings dt{line-height:28.8px}
-.questions li{padding-block:20px;border-top:1px solid var(--line)}
-.findings>div:first-child,.questions li:first-child{border-top:0;padding-top:0}
-.findings>div:last-child,.questions li:last-child{padding-bottom:0}
-.questions .en{color:var(--head)}
-.questions .small{margin-top:4px}
+/* Example: three panels, one finding each, identical structure */
+.wrap>.intro{margin:-20px 0 32px}
+.gives{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:48px 40px;margin-bottom:48px}
+.pic{display:flex;align-items:center;justify-content:center;height:240px;padding:28px;margin-bottom:24px;border:1px solid var(--line);border-radius:16px}
+.pic svg{width:100%;height:100%}
+.gives h3{margin-bottom:8px}
+.cmp{width:100%}
+.cmp p{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 12px;font-size:16px;line-height:1.5;color:var(--head)}
+.cmp b{font-weight:500}
+.cmp i{display:block;height:20px;margin-top:8px;border-radius:6px;background:#D9D9D9}
+.cmp .hot{background:var(--orange);margin-bottom:24px}
+.ask-fr{padding:20px 24px;border-radius:20px 20px 20px 4px;background:var(--tint)}
+.made-up{margin-top:24px}
 
 .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px}
 .stat b{display:block;font-family:var(--fh);color:var(--head)}
@@ -180,12 +147,11 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px 
 .step-two{animation:open .28s var(--ease)}@keyframes open{from{opacity:0;transform:translateY(-8px)}}}
 @media (prefers-reduced-motion:reduce){.btn,.tab{transition:none}}
 @media (max-width:1000px){.wrap{padding-inline:32px}.hero,.contact .wrap{grid-template-columns:minmax(0,1fr);gap:48px}.contact .wrap{gap:32px}.people{grid-template-columns:1fr 1fr}.reviews{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:minmax(0,1fr);gap:32px}.stats{grid-template-columns:1fr 1fr}}
-@media (max-width:1000px){.row{gap:24px 40px}}
-@media (max-width:760px){.row{grid-template-columns:minmax(0,1fr);padding-block:40px}.row.last .btn{grid-column:1;justify-self:stretch}.findings>div{grid-template-columns:minmax(0,1fr)}.facts{gap:12px 32px}}
-@media (max-width:700px){.verdict{font-size:28px}.wrap{padding-inline:24px}section{padding-block:56px}section:first-child{padding-top:32px}h1{font-size:36px}h2,.stat b{font-size:28px}h3,.h3{font-size:20px}
+@media (max-width:900px){.gives{grid-template-columns:minmax(0,1fr);max-width:480px}}
+@media (max-width:700px){.wrap{padding-inline:24px}section{padding-block:56px}section:first-child{padding-top:32px}h1{font-size:36px}h2,.stat b{font-size:28px}h3,.h3{font-size:20px}
 nav{display:none}header img{height:48px}header .wrap{padding-block:12px}.lead{margin:16px 0 24px}.btn{width:100%}.people{gap:32px 16px}.voice{margin-top:24px}.sheet{padding:24px}
 .stats{gap:24px 16px}.tab{padding-inline:18px}}
-@media (max-width:350px){.wrap{padding-inline:20px}.sales th,.sales td{white-space:normal}}
+@media (max-width:350px){.wrap{padding-inline:20px}}
 @media (forced-colors:active){.choice input:checked+span,.tab[aria-selected=true],.tab[aria-pressed=true]{outline:2px solid Highlight}}
 </style>
 <script async src="https://plausible.io/js/pa-wqR0HH6H8YmZ7Otkw3OAK.js"></script>
@@ -195,7 +161,7 @@ nav{display:none}header img{height:48px}header .wrap{padding-block:12px}.lead{ma
 <a class="skip" href="#main">Skip to content</a>
 <header><div class="wrap">
   <img src="/logo-navbar.png" alt="JP Team">
-  <nav aria-label="Main"><a href="#people">Who we are</a><a href="#report">Sample reports</a><a href="#process">How it works</a></nav>
+  <nav aria-label="Main"><a href="#people">Who we are</a><a href="#report">Example</a><a href="#process">How it works</a></nav>
 </div></header>
 <main id="main">
   <section aria-labelledby="h1">
@@ -240,16 +206,16 @@ nav{display:none}header img{height:48px}header .wrap{padding-block:12px}.lead{ma
       </div>
       <div>
         <div class="sheet">
-          <div class="sheet-top"><img src="/logo-navbar.png" alt=""><span>Property Check report</span></div>
-          <h2 class="h3">Boulevard Victor Hugo, Nice</h2>
-          <p class="small">Two rooms, top floor, on sale for €279,000</p>
+          <div class="sheet-top"><img src="/logo-navbar.png" alt=""><span>Example report</span></div>
+          <h2 class="h3">Two-bedroom apartment in Antibes</h2>
+          <p class="small">72 m², third floor, sea view</p>
           <ul>
-            <li><p class="small">The headline says “35 m²”</p><p class="found">The legal area is 28 m², so the price is <mark>€9,964 per m²</mark>, not €7,971</p><p class="small">Source: listing description and national energy register</p></li>
-            <li><p class="small">The advert says €279,000</p><p class="found">A 21 m² apartment in the same building sold for <mark>€8,933 per m²</mark> in October 2025</p><p class="small">Source: sales recorded by the French tax administration</p></li>
-            <li><p class="small">The advert says short-term rental is not banned in the building</p><p class="found">A second home still needs <mark>a permit from the city</mark></p><p class="small">Source: City of Nice change-of-use rules</p></li>
+            <li><p class="small">The price is €690,000</p><p class="found">That is <mark>59% more per m²</mark> than recent sales nearby</p></li>
+            <li><p class="small">The advert says “72 m²”</p><p class="found">The legal area is <mark>62 m²</mark></p></li>
+            <li><p class="small">The advert says “open sea view”</p><p class="found">A six-storey building <mark>will block it</mark></p></li>
           </ul>
         </div>
-        <a class="sheet-link" href="#report">Read the full report</a>
+        <p class="small made-up">We invented this apartment to show what a check can find. <a href="#report">See what you receive</a></p>
       </div>
     </div>
   </section>
@@ -281,76 +247,31 @@ nav{display:none}header img{height:48px}header .wrap{padding-block:12px}.lead{ma
 
   <section id="report" aria-labelledby="h-report">
     <div class="wrap">
-      <h2 id="h-report">Two reports on real apartments in Nice</h2>
-      <div class="tabs" role="tablist" aria-label="Sample reports">
-        <button class="tab" role="tab" id="tab-hugo" aria-controls="panel-hugo" aria-selected="true">Bd Victor Hugo, €279,000</button>
-        <button class="tab" role="tab" id="tab-papon" aria-controls="panel-papon" aria-selected="false" tabindex="-1">Rue J.-P. Papon, €360,000</button>
-      </div>
-      <div class="report" role="tabpanel" id="panel-hugo" aria-labelledby="tab-hugo" tabindex="0">
-        <div class="row">
-          <figure><div class="aerial"><img src="/en/img/aerial-hugo.webp" alt="Aerial view of Boulevard Victor Hugo in Nice" width="800" height="500" loading="lazy"></div><figcaption class="small">Aerial photo: IGN, BD ORTHO</figcaption></figure>
-          <div>
-            <h3>Boulevard Victor Hugo, central Nice</h3>
-            <dl class="facts"><div><dt>Asking price</dt><dd>€279,000</dd></div><div><dt>With notary fees and tax (7–8%)</dt><dd>€298,530–301,320</dd></div><div><dt>Registered area</dt><dd>28 m²</dd></div></dl>
-            <p>One apartment in the national energy register (ADEME) matches the listing: 28 m², energy rating D, summer comfort rated insufficient.</p>
-            <p class="small">House numbers are hidden on this page. Your own report gives the full address, with links to the 3D view and Street View.</p>
-          </div>
-        </div>
-        <div class="row">
-          <div><h3>Is the price fair?</h3><p class="small">50 apartments of 18–39 m² sold within 350 m between January and June 2026. Source: DVF, French tax administration.</p></div>
-          <div>
-            <p class="verdict">47% more per m² than the median sale nearby</p>
-            <p>Some of those apartments were unrenovated, so part of the gap may reflect the renovation.</p>
-            <div class="scale" role="img" aria-label="Price per square metre. Lowest €2,632, median €6,793, highest €13,056. This listing €9,964.">
-              <span class="tag top" style="left:39.9%">Median<b>€6,793</b></span><span class="tag top" style="left:70.3%">This listing<b>€9,964</b></span>
-              <div class="bar"><i class="band" style="left:29.2%;width:20.3%"></i><i class="med" style="left:39.9%"></i><i class="ask" style="left:70.3%"></i></div>
-              <span class="tag low">Lowest<b>€2,632</b></span><span class="tag" style="left:39.4%">Half of sales<b>€5,681–7,792</b></span><span class="tag high">Highest<b>€13,056</b></span>
-            </div>
-            <details><summary>See the latest four recorded sales in this building</summary><table class="sales"><caption class="vh">Latest four recorded sales in this building</caption><thead><tr><th scope="col">Date</th><th scope="col">Size</th><th scope="col">Price</th><th scope="col">Per m²</th></tr></thead><tbody><tr><td>Oct 2025</td><td>21 m²</td><td>€190,800</td><td>€8,933</td></tr><tr><td>Sep 2025</td><td>119 m²</td><td>€850,000</td><td>€7,173</td></tr><tr><td>Sep 2025</td><td>84 m²</td><td>€585,000</td><td>€7,004</td></tr><tr><td>Jan 2025</td><td>84 m²</td><td>€440,000</td><td>€5,268</td></tr></tbody></table></details>
-          </div>
-        </div>
-        <div class="row">
-          <h3>What the advert means for you</h3>
-          <dl class="findings"><div><dt>“35 m²”</dt><dd>The legal Carrez area is 28 m². The price is €9,964 per m², not €7,971.</dd></div><div><dt>“Lift”</dt><dd>The lift stops at the fourth floor, one floor below the apartment.</dd></div><div><dt>Short-term rental not banned in the building</dt><dd>Nice still requires a municipal change-of-use permit (<span lang="fr">changement d’usage</span>) before a second home can be let short-term.</dd></div></dl>
-        </div>
-        <div class="row">
-          <div><h3>What to ask the agency</h3><p class="small">Your report includes the questions in French, ready to send.</p></div>
-          <ol class="questions"><li><p class="en">Could you send us the Carrez area certificate?</p><p class="small" lang="fr">Pouvez-vous nous transmettre le certificat de mesurage Loi Carrez ?</p></li><li><p class="en">Did the co-owners authorise the macerator toilet?</p><p class="small" lang="fr">L’installation du WC sanibroyeur a-t-elle été autorisée par la copropriété ?</p></li><li><p class="en">Has a change-of-use permit already been granted for this apartment?</p><p class="small" lang="fr">Un changement d’usage a-t-il déjà été accordé pour ce lot ?</p></li></ol>
-        </div>
-      </div>
-      <div class="report" role="tabpanel" id="panel-papon" aria-labelledby="tab-papon" tabindex="0" hidden>
-        <div class="row">
-          <figure><div class="aerial"><img src="/en/img/aerial-papon.webp" alt="Aerial view of Rue Jean-Pierre Papon with the apartment building and the hotel site marked" width="800" height="500" loading="lazy"><span class="pin" style="left:57%;top:49.2%"><b class="up">Apartment</b></span><span class="pin hot" style="left:43%;top:50.8%"><b class="down">Hotel site</b></span></div><figcaption class="small">Aerial photo: IGN, BD ORTHO</figcaption></figure>
-          <div>
-            <h3>Rue Jean-Pierre Papon, Port district, Nice</h3>
-            <dl class="facts"><div><dt>Asking price</dt><dd>€360,000</dd></div><div><dt>With notary fees and tax (7–8%)</dt><dd>€385,200–388,800</dd></div><div><dt>Registered area</dt><dd>43.8 m²</dd></div></dl>
-            <p>One apartment in the national energy register (ADEME) matches the listing: 43.8 m², third floor, energy rating A.</p>
-            <p class="small">House numbers are hidden on this page. Your own report gives the full address, with links to the 3D view and Street View.</p>
-          </div>
-        </div>
-        <div class="row">
-          <div><h3>Is the price fair?</h3><p class="small">61 apartments of 29–61 m² sold within 350 m between January and June 2026. Source: DVF, French tax administration.</p></div>
-          <div>
-            <p class="verdict">38% more per m² than the median sale nearby</p>
-            <p>Some of those buildings are older, so part of the gap may reflect a 2017 building with an A energy rating.</p>
-            <div class="scale" role="img" aria-label="Price per square metre. Lowest €2,439, median €5,937, highest €10,761. This listing €8,219.">
-              <span class="tag top" style="left:42.0%">Median<b>€5,937</b></span><span class="tag top" style="left:69.5%">This listing<b>€8,219</b></span>
-              <div class="bar"><i class="band" style="left:32.0%;width:21.4%"></i><i class="med" style="left:42.0%"></i><i class="ask" style="left:69.5%"></i></div>
-              <span class="tag low">Lowest<b>€2,439</b></span><span class="tag" style="left:42.7%">Half of sales<b>€5,100–6,883</b></span><span class="tag high">Highest<b>€10,761</b></span>
-            </div>
-            <details><summary>See the latest four recorded sales on this street</summary><table class="sales"><caption class="vh">Latest four recorded sales on this street</caption><thead><tr><th scope="col">Date</th><th scope="col">Size</th><th scope="col">Price</th><th scope="col">Per m²</th></tr></thead><tbody><tr><td>Jun 2026</td><td>42 m²</td><td>€340,000</td><td>€8,095</td></tr><tr><td>Jun 2026</td><td>65 m²</td><td>€370,000</td><td>€5,692</td></tr><tr><td>Apr 2026</td><td>66 m²</td><td>€265,000</td><td>€4,015</td></tr><tr><td>Nov 2025</td><td>41 m²</td><td>€280,000</td><td>€6,816</td></tr></tbody></table></details>
-          </div>
-        </div>
-        <div class="row">
-          <h3>What the advert means for you</h3>
-          <dl class="findings"><div><dt>“South-west terrace”</dt><dd>A hotel with six floors above ground level is being built about 25 m away, on the terrace side of the street. The developer plans to open it in 2027. Check the view and the afternoon sun on site.</dd></div><div><dt>“Built in 2017”</dt><dd>The ten-year structural warranty ends in 2027. Ask whether the co-owners have commissioned a final audit and reported any defects.</dd></div><div><dt>No parking or cellar mentioned</dt><dd>The building has an underground garage. Ask whether a space or a cellar is included in the price.</dd></div></dl>
-        </div>
-        <div class="row">
-          <div><h3>What to ask the agency</h3><p class="small">Your report includes the questions in French, ready to send.</p></div>
-          <ol class="questions"><li><p class="en">Does the apartment directly face the building site across the street?</p><p class="small" lang="fr">L’appartement a-t-il un vis-à-vis direct avec le chantier de l’immeuble R+6 en face ?</p></li><li><p class="en">Is a cellar or an underground parking space included in the sale?</p><p class="small" lang="fr">Une cave ou un stationnement en sous-sol sont-ils inclus dans la vente ?</p></li><li><p class="en">Do the last three co-owners’ meeting minutes mention an end-of-warranty audit?</p><p class="small" lang="fr">Un audit de fin de garantie décennale figure-t-il dans les trois derniers procès-verbaux d’assemblée générale ?</p></li></ol>
-        </div>
-      </div>
-      <div class="row last"><a class="btn" href="#contact">Check your listing</a></div>
+      <h2 id="h-report">What you receive</h2>
+      <p class="intro">Shown on an apartment we invented, on sale in Antibes for €690,000.</p>
+      <ul class="gives">
+        <li>
+          <div class="pic"><div class="cmp" role="img" aria-label="Price per square metre. This listing €11,129, recent sales nearby €7,000."><p>This listing<b>€11,129 per m²</b></p><i class="hot"></i><p>Recent sales nearby<b>€7,000 per m²</b></p><i style="width:62.9%"></i></div></div>
+          <h3>Whether the price is fair</h3>
+          <p>This apartment costs 59% more per m² than recent sales nearby.</p>
+        </li>
+        <li>
+          <div class="pic"><svg viewBox="0 0 320 180" role="img" aria-label="Side view: a new six-storey building stands between the apartment and the sea">
+            <path d="M0 150H238" stroke="#111" stroke-width="2"/><path d="M238 150q10-8 20.500 0t20.500 0 20.500 0 20.500 0V180H238z" fill="#BFD9E6"/>
+            <rect x="28" y="70" width="62" height="80" fill="#fff" stroke="#111" stroke-width="2"/><g fill="#D9D9D9"><rect x="40" y="82" width="12" height="12"/><rect x="40" y="104" width="12" height="12"/><rect x="40" y="126" width="12" height="12"/><rect x="66" y="104" width="12" height="12"/><rect x="66" y="126" width="12" height="12"/></g><rect x="66" y="82" width="12" height="12" fill="#FF622E"/>
+            <path d="M92 88H146" stroke="#FF622E" stroke-width="2.500" stroke-dasharray="6 5"/>
+            <rect x="148" y="30" width="62" height="120" fill="#FFD9CB" stroke="#FF622E" stroke-width="2.500"/><path d="M148 50h62M148 70h62M148 90h62M148 110h62M148 130h62" stroke="#FF622E"/>
+          </svg></div>
+          <h3>What the advert leaves out</h3>
+          <p>A new building across the street will block the sea view.</p>
+        </li>
+        <li>
+          <div class="pic"><blockquote class="ask-fr" lang="fr">Pouvez-vous nous transmettre le certificat de mesurage Loi Carrez ?</blockquote></div>
+          <h3>What to ask the agency</h3>
+          <p>Your questions come in French, with an English translation.</p>
+        </li>
+      </ul>
+      <a class="btn" href="#contact">Check your listing</a>
     </div>
   </section>
 
@@ -510,8 +431,8 @@ function askMore(form,box,email,link){
 function nextStep(form,box,email,link,a){
   var n=document.createElement('div');n.className='next';
   if(a.horizon==='Just looking'){
-    say(box,'Thank you, Michał has your answers','While you wait, see what a finished report looks like.');
-    n.innerHTML='<a href="#report">Read a sample report</a>';
+    say(box,'Thank you, Michał has your answers','While you wait, see what the report covers.');
+    n.innerHTML='<a href="#report">See an example</a>';
   }else if(a.horizon==='Within 3 months'&&a.help!=='Only the report'){
     say(box,'Would you like to talk to Michał?','You plan to buy soon, so a call may help. Leave your number and Michał will call you about this listing. The report will come by email either way.');
     var id=form.dataset.place+'-phone';
@@ -565,12 +486,6 @@ talk.addEventListener('submit',function(e){
     'We have your enquiry','We will reply to '+talk.email.value.trim()+'.','Property Check enquiry');
 });
 
-var tabs=[].slice.call(document.querySelectorAll('[role=tab]'));
-function pick(t,focus){tabs.forEach(function(x){var on=x===t;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;document.getElementById(x.getAttribute('aria-controls')).hidden=!on});if(focus)t.focus()}
-tabs.forEach(function(t,i){
-  t.addEventListener('click',function(){pick(t)});
-  t.addEventListener('keydown',function(e){var n={ArrowRight:i+1,ArrowLeft:i-1,Home:0,End:tabs.length-1}[e.key];if(n===undefined)return;e.preventDefault();pick(tabs[(n+tabs.length)%tabs.length],true)});
-});
 var modes=[].slice.call(document.querySelectorAll('[data-mode]'));
 modes.forEach(function(b){b.addEventListener('click',function(){modes.forEach(function(x){var on=x===b;x.setAttribute('aria-pressed',on);document.getElementById(x.dataset.mode).hidden=!on})})});
 })();
