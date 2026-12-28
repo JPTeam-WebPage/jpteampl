@@ -68,14 +68,14 @@ fieldset{border:0;margin-bottom:24px;min-width:0}
 .hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:64px;align-items:start}
 .lead{margin:24px 0 32px;max-width:54ch}
 .hero .check-form,.hero .done{max-width:540px}
-.contrast{border:1px solid var(--line);border-radius:16px;padding:32px}
-.contrast>p{margin:4px 0 16px;color:var(--muted)}
-.contrast table{width:100%;border-collapse:collapse}
-.contrast th,.contrast td{text-align:start;vertical-align:top;padding:16px 0;border-top:1px solid var(--line)}
-.contrast thead th{border-top:0;padding-block:8px;font-weight:500;color:var(--muted)}
-.contrast td:first-child,.contrast thead th:first-child{width:36%;padding-inline-end:20px;color:var(--muted)}
-.contrast td:last-child{color:var(--head)}
-.contrast a{display:inline-block;padding-block:12px 0;font-weight:500;color:var(--head)}
+.voice{display:flex;gap:16px;align-items:flex-start;margin-top:32px;max-width:540px}
+.voice img{flex:none;width:64px;height:64px;border-radius:50%}
+.voice figcaption{margin-top:4px}
+blockquote{color:var(--head);text-wrap:pretty}
+.case h2{margin:24px 0 12px}
+.case p+p{margin-top:8px}
+.case>a{display:inline-block;padding-block:12px;font-weight:500;color:var(--head)}
+.case .credit{margin-top:4px}
 
 .tabs{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:32px}
 .tab{min-height:56px;padding:12px 24px;border:1px solid var(--field);border-radius:999px;background:#fff;color:var(--head);font:400 18px/1.4 var(--fb);cursor:pointer;transition:transform .14s var(--ease)}
@@ -115,14 +115,16 @@ figcaption{margin-top:8px;color:var(--muted)}
 .questions li:first-child{border-top:0;padding-top:0}
 .questions .small{margin-top:4px}
 
-.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px;margin-bottom:56px}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px}
 .stat b{display:block;font-family:var(--fh);color:var(--head)}
 .stat span{display:block;color:var(--muted);overflow-wrap:anywhere}
-.people{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px 64px}
-.person{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:end}
-.people img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:16px}
-.people h3{margin-bottom:8px}
-.founders{grid-column:1/-1;border-top:1px solid var(--line);padding-top:32px}
+.people{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px 24px}
+.people img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:16px;margin-bottom:16px}
+.people p{margin-top:4px}
+.rating{border-top:1px solid var(--line);margin-block:56px;padding-top:56px}
+.reviews{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 48px;margin-block:24px}
+.reviews .small{margin-top:8px}
+.after{margin-top:56px;text-decoration:none}
 .steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:48px}
 .steps h3{margin-bottom:12px}
 
@@ -138,11 +140,11 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px 
 @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}
 .step-two{animation:open .28s var(--ease)}@keyframes open{from{opacity:0;transform:translateY(-8px)}}}
 @media (prefers-reduced-motion:reduce){.btn,.tab{transition:none}}
-@media (max-width:1000px){.wrap{padding-inline:32px}.hero,.report,.contact .wrap{grid-template-columns:minmax(0,1fr);gap:48px}.contact .wrap{gap:0}.steps{grid-template-columns:minmax(0,1fr);gap:32px}.stats{grid-template-columns:1fr 1fr}.people{gap:32px}.person{grid-template-columns:minmax(0,1fr);align-content:start}}
+@media (max-width:1000px){.wrap{padding-inline:32px}.hero,.report,.contact .wrap{grid-template-columns:minmax(0,1fr);gap:48px}.contact .wrap{gap:32px}.people{grid-template-columns:1fr 1fr}.reviews{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:minmax(0,1fr);gap:32px}.stats{grid-template-columns:1fr 1fr}}
 @media (max-width:700px){.wrap{padding-inline:24px}section{padding-block:56px}section:first-child{padding-top:32px}h1{font-size:36px}h2,.stat b{font-size:28px}h3,.h3{font-size:20px}
-nav{display:none}header img{height:48px}header .wrap{padding-block:12px}.lead{margin:16px 0 24px}.btn{width:100%}.contrast{padding:24px}
-.people{gap:32px 16px}.person{grid-template-columns:minmax(0,1fr);gap:16px;align-content:start}.stats{gap:24px 16px}.tab{padding-inline:18px}}
-@media (max-width:350px){.wrap{padding-inline:20px}.contrast{padding:16px}.figures{grid-template-columns:1fr}.sales th,.sales td{white-space:normal}}
+nav{display:none}header img{height:48px}header .wrap{padding-block:12px}.lead{margin:16px 0 24px}.btn{width:100%}.people{gap:32px 16px}.voice{margin-top:24px}
+.stats{gap:24px 16px}.tab{padding-inline:18px}}
+@media (max-width:350px){.wrap{padding-inline:20px}.figures{grid-template-columns:1fr}.sales th,.sales td{white-space:normal}}
 @media (forced-colors:active){.choice input:checked+span,.tab[aria-selected=true],.tab[aria-pressed=true]{outline:2px solid Highlight}}
 </style>
 <script async src="https://plausible.io/js/pa-wqR0HH6H8YmZ7Otkw3OAK.js"></script>
@@ -152,14 +154,14 @@ nav{display:none}header img{height:48px}header .wrap{padding-block:12px}.lead{ma
 <a class="skip" href="#main">Skip to content</a>
 <header><div class="wrap">
   <img src="/logo-navbar.png" alt="JP Team">
-  <nav aria-label="Main"><a href="#report">Sample reports</a><a href="#people">Who we are</a><a href="#process">How it works</a></nav>
+  <nav aria-label="Main"><a href="#people">Who we are</a><a href="#report">Sample reports</a><a href="#process">How it works</a></nav>
 </div></header>
 <main id="main">
   <section aria-labelledby="h1">
     <div class="wrap hero">
       <div>
-        <h1 id="h1">Check a French Riviera listing <strong>before you book a flight</strong></h1>
-        <p class="lead">Paste the link. We look for the building, compare the price with recorded sales nearby and write your questions for the agency in French.</p>
+        <h1 id="h1">See what a French Riviera listing <strong>leaves out</strong></h1>
+        <p class="lead">Paste the link before you book a flight. We look for the building, check what stands around it and compare the price with recorded sales nearby.</p>
         <form class="check-form" data-place="hero" novalidate>
           <div class="field">
             <label for="hero-link">Link to the listing</label>
@@ -185,23 +187,48 @@ nav{display:none}header img{height:48px}header .wrap{padding-block:12px}.lead{ma
               <button type="submit" class="btn">Email me the report</button>
             </div>
           </div>
-          <p class="note">Free. No phone number, no newsletter, and we do not contact the selling agency. <a href="/polityka-prywatnosci">Privacy policy (in Polish)</a></p>
+          <p class="note">Free. No phone number needed, and we do not contact the selling agency. <a href="/polityka-prywatnosci">Privacy policy (in Polish)</a></p>
           <p class="err form-err" role="alert"></p>
         </form>
         <div class="done" tabindex="-1" hidden></div>
+        <figure class="voice">
+          <img src="/en/img/slawomir-face.webp" alt="Sławomir Skomiał" width="160" height="160">
+          <div><blockquote>“He advises, makes suggestions and does not push properties on you.”</blockquote>
+          <figcaption>Łukasz Wieczorek about Sławomir Skomiał. <a href="https://www.google.com/maps/place/Pedersen+Jens/@43.4311582,6.78003,670m/data=!4m8!3m7!1s0x12ce978f481ac417:0xe62de45365a60c7f!8m2!3d43.4311582!4d6.78003!9m1!1b1!16s%2Fg%2F1td8vdm9" target="_blank" rel="noopener">Rated 5.0 on Google</a></figcaption></div>
+        </figure>
       </div>
-      <div class="contrast">
-        <h2 class="h3">What one listing in Nice left out</h2>
-        <p class="small">Two rooms, Rue Jean-Pierre Papon, €360,000</p>
-        <table>
-          <thead><tr><th scope="col">In the advert</th><th scope="col">In our report</th></tr></thead>
-          <tbody>
-            <tr><td>South-west terrace</td><td><strong>A six-floor hotel is being built about 25 m away, on the terrace side</strong></td></tr>
-            <tr><td>€360,000 for 44 m²</td><td>€8,219 per m². The median of recorded sales nearby is €5,937</td></tr>
-            <tr><td>Built in 2017</td><td>The ten-year structural warranty ends in 2027</td></tr>
-          </tbody>
-        </table>
-        <a href="#report">See the full report</a>
+      <div class="case">
+        <div class="aerial"><img src="/en/img/aerial-papon.webp" alt="Aerial view of Rue Jean-Pierre Papon in Nice with the advertised apartment and the hotel site across the street marked" width="800" height="500"><span class="pin" style="left:57%;top:49.2%"><b class="up">Apartment</b></span><span class="pin hot" style="left:43%;top:50.8%"><b class="down">Hotel site</b></span></div>
+        <h2 class="h3">This advert did not mention the hotel being built across the street</h2>
+        <p>An apartment in Nice, on sale for €360,000 with a south-west terrace. Six floors are going up about 25 m away, on the terrace side.</p>
+        <p>The price is also 38% above the median of recorded sales nearby.</p>
+        <a href="#report">Read the report on this apartment</a>
+        <p class="small credit">Aerial photo: IGN, BD ORTHO</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="people" aria-labelledby="h-people">
+    <div class="wrap">
+      <h2 id="h-people">The people behind your report</h2>
+      <div class="people">
+        <div><img src="/en/img/michal.webp" alt="Michał Skomiał" width="600" height="750" loading="lazy"><h3>Michał Skomiał</h3><p>Checks your listing against public records and reads every report before it is sent.</p></div>
+        <div><img src="/en/img/slawomir.webp" alt="Sławomir Skomiał" width="600" height="750" loading="lazy"><h3>Sławomir Skomiał</h3><p>Michał’s father. Inspects buildings on site and negotiates with agencies in French.</p></div>
+        <div><img src="/en/img/jens.webp" alt="Jens Pedersen" width="600" height="750" loading="lazy"><h3>Jens Pedersen</h3><p>Founded the agency with Dorte. Opened his own firm in Denmark in 1988.</p></div>
+        <div><img src="/en/img/dorte.webp" alt="Dorte Pedersen" width="600" height="750" loading="lazy"><h3>Dorte Pedersen</h3><p>Has worked with Jens in the south of France for almost 30 years.</p></div>
+      </div>
+      <div class="rating"><h3>Clients rate us 5.0 on Google</h3>
+      <ul class="reviews">
+            <li><blockquote>“Outstanding service. Sławek looked after us from landing in Nice through to the purchase, and afterwards too. He is highly respected by other agents.”</blockquote><p class="small">La Mare Houseboats</p></li>
+            <li><blockquote>“We worked with Sławek and Jens on buying our house in France while we were still in Poland. Sławek was very helpful, both in sending us suggestions and in contacting sellers.”</blockquote><p class="small">Agata</p></li>
+            <li><blockquote>“A committed and friendly agent. He advises, makes suggestions and does not push properties on you. He knows the local market extremely well.”</blockquote><p class="small">Łukasz Wieczorek</p></li>
+          </ul>
+      <p class="small">Google reviews of our work as buyer’s agents, translated from Polish. <a href="https://www.google.com/maps/place/Pedersen+Jens/@43.4311582,6.78003,670m/data=!4m8!3m7!1s0x12ce978f481ac417:0xe62de45365a60c7f!8m2!3d43.4311582!4d6.78003!9m1!1b1!16s%2Fg%2F1td8vdm9" target="_blank" rel="noopener">Read them on Google</a></p></div>
+      <div class="stats">
+        <div class="stat"><b>200+</b><span>completed transactions</span></div>
+        <div class="stat"><b>€100M+</b><span>total value of those transactions</span></div>
+        <div class="stat"><b>Carte T</b><span>French estate agent licence CPI 83032021000000022</span></div>
+        <div class="stat"><b>Forbes</b><span><a href="https://www.forbes.pl/inwestowanie/polacy-odrzucili-hiszpanie-i-kupili-dom-we-francji-w-zyciu-tak-nie-zmarzlismy/bd393b6" target="_blank" rel="noopener">Forbes Poland interviewed one of our clients</a></span></div>
       </div>
     </div>
   </section>
@@ -273,40 +300,25 @@ nav{display:none}header img{height:48px}header .wrap{padding-block:12px}.lead{ma
             <ol class="questions"><li><p lang="fr">Pouvez-vous nous transmettre le certificat de mesurage Loi Carrez ?</p><p class="small">Could you send us the Carrez area certificate?</p></li><li><p lang="fr">L’installation du WC sanibroyeur a-t-elle été autorisée par la copropriété ?</p><p class="small">Did the co-owners authorise the macerator toilet?</p></li><li><p lang="fr">Un changement d’usage a-t-il déjà été accordé pour ce lot ?</p><p class="small">Has a change-of-use permit already been granted for this apartment?</p></li></ol>
           </div>
         </div>
-    </div>
-  </section>
-
-  <section id="people" aria-labelledby="h-people">
-    <div class="wrap">
-      <h2 id="h-people">The people who check your listing</h2>
-      <div class="stats">
-        <div class="stat"><b>200+</b><span>completed transactions</span></div>
-        <div class="stat"><b>€100M+</b><span>total value of those transactions</span></div>
-        <div class="stat"><b>5.0</b><span>rating on Google</span></div>
-        <div class="stat"><b>Carte T</b><span>French estate agent licence CPI 83032021000000022</span></div>
-      </div>
-      <div class="people">
-        <div class="person"><img src="/en/img/michal.webp" alt="Michał Skomiał" width="720" height="900" loading="lazy"><div><h3>Michał Skomiał</h3><p>Reads your listing against the energy register and recorded sales before you travel.</p></div></div>
-        <div class="person"><img src="/en/img/slawomir.webp" alt="Sławomir Skomiał" width="720" height="900" loading="lazy"><div><h3>Sławomir Skomiał</h3><p>Inspects the building on site and negotiates with the agency in French.</p></div></div>
-        <div class="founders"><h3>Jens and Dorte Pedersen</h3><p>The Danish couple who founded the agency in Saint-Raphaël. Michał and Sławomir, son and father, work under its licence.</p></div>
-      </div>
+      <a class="btn after" href="#contact">Check your listing</a>
     </div>
   </section>
 
   <section id="process" aria-labelledby="h-process">
     <div class="wrap">
-      <h2 id="h-process">How the check works and who pays for it</h2>
+      <h2 id="h-process">What happens after you paste the link</h2>
       <ol class="steps">
-        <li><h3>You paste the link</h3><p>You see recorded prices for the town straight away. We then look for the exact building in the energy register and read the advert against public records.</p></li>
+        <li><h3>You see town prices first</h3><p>Recorded prices for the town appear on this page straight away. After you leave an email, we look for the exact building in the energy register and read the advert against public records.</p></li>
         <li><h3>Michał reviews the report</h3><p>He reads every report before it goes to your inbox. If the address cannot be confirmed, the report says so and uses the approximate location.</p></li>
-        <li><h3>The report costs you nothing</h3><p>We are buyer’s agents. If you later buy through us, the selling agency shares its commission with us and the property price stays the same. If you do not, you keep the report and owe us nothing.</p></li>
+        <li><h3>You decide what to do next</h3><p>The report is free because we are buyer’s agents. If you later buy through us, the selling agency shares its commission with us and the property price stays the same. If you do not, you keep the report and owe us nothing.</p></li>
       </ol>
     </div>
   </section>
 
   <section class="contact" id="contact" aria-labelledby="h-contact">
     <div class="wrap">
-      <h2 id="h-contact">Send us a listing or tell us what you are looking for</h2>
+      <div><h2 id="h-contact">Send us a listing or tell us what you are looking for</h2>
+      <figure class="voice"><img src="/en/img/slawomir-face.webp" alt="" width="160" height="160" loading="lazy"><div><blockquote>“A professional approach, great contact and support at every stage of buying in St. Raphaël.”</blockquote><figcaption>Agnieszka Kozłowska, Google review</figcaption></div></figure></div>
       <div>
         <div class="tabs" role="group" aria-label="What would you like to send?">
           <button type="button" class="tab" data-mode="mode-link" aria-pressed="true">I have a link</button>
@@ -337,7 +349,7 @@ nav{display:none}header img{height:48px}header .wrap{padding-block:12px}.lead{ma
               <button type="submit" class="btn">Email me the report</button>
             </div>
           </div>
-          <p class="note">Free. No phone number, no newsletter, and we do not contact the selling agency. <a href="/polityka-prywatnosci">Privacy policy (in Polish)</a></p>
+          <p class="note">Free. No phone number needed, and we do not contact the selling agency. <a href="/polityka-prywatnosci">Privacy policy (in Polish)</a></p>
           <p class="err form-err" role="alert"></p>
         </form>
         <div class="done" tabindex="-1" hidden></div></div>
