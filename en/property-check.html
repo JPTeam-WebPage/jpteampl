@@ -62,11 +62,22 @@ fieldset{border:0;margin-bottom:24px;min-width:0}
 .snapshot{margin-bottom:24px}
 .snapshot:empty{display:none}
 .snapshot p+p{margin-top:4px}
+.done{scroll-margin-top:24px}
 .done:focus{outline:0}
 .done p{margin-top:8px}
+.more{margin-top:24px}
+.more fieldset{margin-top:24px}
+.next{margin-top:24px}
+.next .btn{margin-top:8px}
+.next a{font-weight:500;color:var(--head)}
+input[type=tel]{width:100%;min-height:56px;padding:14px 16px;border:1px solid var(--field);border-radius:12px;background:#fff;color:var(--head);font:400 18px/1.4 var(--fb)}
+input[type=tel]:focus-visible{outline-offset:2px;border-color:var(--head)}
 
 .hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:64px;align-items:start}
 .lead{margin:24px 0 32px;max-width:54ch}
+.gets{margin-top:12px}
+.gets li{position:relative;padding-inline-start:20px;margin-top:4px}
+.gets li::before{content:"";position:absolute;inset-inline-start:0;top:.7em;width:6px;height:6px;border-radius:50%;background:var(--orange)}
 .hero .check-form,.hero .done{max-width:540px}
 .voice{display:flex;gap:16px;align-items:flex-start;margin-top:32px;max-width:540px}
 .voice img{flex:none;width:64px;height:64px;border-radius:50%}
@@ -177,14 +188,20 @@ nav{display:none}header img{height:48px}header .wrap{padding-block:12px}.lead{ma
     <div class="wrap hero">
       <div>
         <h1 id="h1">Is that French Riviera apartment <strong>worth the asking price?</strong></h1>
-        <p class="lead">Send us the listing. We compare it with recorded sales nearby, check the building against public records and write your questions for the agency in French. Free, by email.</p>
+        <div class="lead"><p>Send us the link to the listing. Your report covers three things:</p>
+        <ul class="gets">
+          <li>The asking price compared with recorded sales nearby</li>
+          <li>The building checked against public records</li>
+          <li>Your questions for the agency, written in French</li>
+        </ul></div>
         <form class="check-form" data-place="hero" novalidate>
           <div class="field">
             <label for="hero-link">Link to the listing</label>
             <input type="url" inputmode="url" id="hero-link" name="link" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="https://" aria-describedby="hero-link-err" required>
             <p class="err" id="hero-link-err" hidden></p>
           </div>
-          <button type="submit" class="btn step-one">Check this listing</button>
+          <div class="step-one"><button type="submit" class="btn">Check this listing</button>
+          <p class="note">Free. For the main Riviera towns you see recent sale prices straight away. The full report comes by email.</p></div>
           <div class="step-two" hidden>
             <div class="step-inner">
               <div class="field">
@@ -197,8 +214,6 @@ nav{display:none}header img{height:48px}header .wrap{padding-block:12px}.lead{ma
                 <input type="email" id="hero-email" name="email" autocomplete="email" aria-describedby="hero-email-err" required>
                 <p class="err" id="hero-email-err" hidden></p>
               </div>
-              <fieldset><legend>When would you like to buy? (optional)</legend><div class="choices"><label class="choice"><input type="radio" name="horizon" value="Within 3 months"><span>Within 3 months</span></label><label class="choice"><input type="radio" name="horizon" value="This year or next"><span>This year or next</span></label><label class="choice"><input type="radio" name="horizon" value="Just looking"><span>Just looking</span></label></div></fieldset>
-              <fieldset><legend>How would you pay? (optional)</legend><div class="choices"><label class="choice"><input type="radio" name="funding" value="Cash"><span>Cash</span></label><label class="choice"><input type="radio" name="funding" value="Mortgage"><span>Mortgage</span></label></div></fieldset>
               <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
               <button type="submit" class="btn">Email me the report</button>
               <p class="note">No phone number needed, and we do not contact the selling agency. <a href="/polityka-prywatnosci">Privacy policy (in Polish)</a></p>
@@ -347,7 +362,8 @@ nav{display:none}header img{height:48px}header .wrap{padding-block:12px}.lead{ma
             <input type="url" inputmode="url" id="bottom-link" name="link" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="https://" aria-describedby="bottom-link-err" required>
             <p class="err" id="bottom-link-err" hidden></p>
           </div>
-          <button type="submit" class="btn step-one">Check this listing</button>
+          <div class="step-one"><button type="submit" class="btn">Check this listing</button>
+          <p class="note">Free. For the main Riviera towns you see recent sale prices straight away. The full report comes by email.</p></div>
           <div class="step-two" hidden>
             <div class="step-inner">
               <div class="field">
@@ -360,13 +376,11 @@ nav{display:none}header img{height:48px}header .wrap{padding-block:12px}.lead{ma
                 <input type="email" id="bottom-email" name="email" autocomplete="email" aria-describedby="bottom-email-err" required>
                 <p class="err" id="bottom-email-err" hidden></p>
               </div>
-              <fieldset><legend>When would you like to buy? (optional)</legend><div class="choices"><label class="choice"><input type="radio" name="horizon" value="Within 3 months"><span>Within 3 months</span></label><label class="choice"><input type="radio" name="horizon" value="This year or next"><span>This year or next</span></label><label class="choice"><input type="radio" name="horizon" value="Just looking"><span>Just looking</span></label></div></fieldset>
-              <fieldset><legend>How would you pay? (optional)</legend><div class="choices"><label class="choice"><input type="radio" name="funding" value="Cash"><span>Cash</span></label><label class="choice"><input type="radio" name="funding" value="Mortgage"><span>Mortgage</span></label></div></fieldset>
               <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
               <button type="submit" class="btn">Email me the report</button>
             </div>
           </div>
-          <p class="note">Free. No phone number needed, and we do not contact the selling agency. <a href="/polityka-prywatnosci">Privacy policy (in Polish)</a></p>
+          <p class="note">No phone number needed, and we do not contact the selling agency. <a href="/polityka-prywatnosci">Privacy policy (in Polish)</a></p>
           <p class="err form-err" role="alert"></p>
         </form>
         <div class="done" tabindex="-1" hidden></div></div>
@@ -389,6 +403,15 @@ nav{display:none}header img{height:48px}header .wrap{padding-block:12px}.lead{ma
   <p>Jens Pedersen SARL, 29 impasse de la Guifette, 83700 Saint-Raphaël, France</p>
   <p>SIREN 437 566 961. The report does not replace advice from a French notaire.</p>
 </div></footer>
+<template id="more-tpl"><form class="more" novalidate>
+  <p>Four quick questions help Michał prepare. You can skip them, the report will come either way.</p>
+  <fieldset><legend>When would you like to buy?</legend><div class="choices"><label class="choice"><input type="radio" name="horizon" value="Within 3 months"><span>Within 3 months</span></label><label class="choice"><input type="radio" name="horizon" value="In 3 to 12 months"><span>In 3 to 12 months</span></label><label class="choice"><input type="radio" name="horizon" value="Just looking"><span>Just looking</span></label></div></fieldset>
+  <fieldset><legend>How would you pay?</legend><div class="choices"><label class="choice"><input type="radio" name="funding" value="Cash"><span>Cash</span></label><label class="choice"><input type="radio" name="funding" value="Mortgage"><span>Mortgage</span></label><label class="choice"><input type="radio" name="funding" value="Not decided"><span>Not decided</span></label></div></fieldset>
+  <fieldset><legend>What worries you most about this listing?</legend><div class="choices"><label class="choice"><input type="radio" name="worry" value="The price"><span>The price</span></label><label class="choice"><input type="radio" name="worry" value="The building"><span>The building</span></label><label class="choice"><input type="radio" name="worry" value="Rental rules"><span>Rental rules</span></label><label class="choice"><input type="radio" name="worry" value="Buying from abroad"><span>Buying from abroad</span></label></div></fieldset>
+  <fieldset><legend>What help would you like?</legend><div class="choices"><label class="choice"><input type="radio" name="help" value="Only the report"><span>Only the report</span></label><label class="choice"><input type="radio" name="help" value="Help buying this property"><span>Help buying this property</span></label><label class="choice"><input type="radio" name="help" value="Help finding others"><span>Help finding others</span></label></div></fieldset>
+  <button type="submit" class="btn">Send my answers</button>
+  <p class="err form-err" role="alert"></p>
+</form></template>
 <script>
 (function(){
 'use strict';
@@ -430,19 +453,68 @@ function mailer(){
     s.onerror=function(){lib=null;s.remove();no(new Error('EmailJS did not load'))};document.head.append(s);
   }));
 }
-function send(form,btn,params,doneTitle,doneText,event){
+function post(form,btn,params,ok){
   var err=form.querySelector('.form-err'),label=btn.textContent;err.textContent='';
-  if(form.website.value)return;
   btn.disabled=true;btn.textContent='Sending…';
   mailer().then(function(m){return m.send('service_yxvh9rc','template_h9rxuma',params)}).then(function(){
-    track(event,{place:form.dataset.place});
-    var d=form.nextElementSibling,h=document.createElement('h3'),p=document.createElement('p');
-    h.textContent=doneTitle;p.textContent=doneText;d.replaceChildren(h,p);form.hidden=true;d.hidden=false;d.focus();
+    btn.disabled=false;btn.textContent=label;ok();
   }).catch(function(e){
     console.error('Property Check form:',e);
     err.textContent='Your request was not sent. Please try again or email slawek@jpteam.pl.';
     btn.disabled=false;btn.textContent=label;
   });
+}
+function say(box,title,text){
+  var h=document.createElement('h3'),p=document.createElement('p');
+  h.textContent=title;p.textContent=text;box.replaceChildren(h,p);box.hidden=false;box.focus({preventScroll:true});
+  requestAnimationFrame(function(){var y=box.getBoundingClientRect().top;if(y<0||y>innerHeight*.6)box.scrollIntoView({block:'start'})});
+}
+function send(form,btn,params,doneTitle,doneText,event,then){
+  if(form.website.value)return;
+  post(form,btn,params,function(){
+    track(event,{place:form.dataset.place});
+    var d=form.nextElementSibling;form.hidden=true;say(d,doneTitle,doneText);if(then)then(d);
+  });
+}
+/* After the lead is saved: optional questions, then a next step that depends on the answers */
+function askMore(form,box,email,link){
+  var q=document.getElementById('more-tpl').content.firstElementChild.cloneNode(true);box.append(q);
+  q.addEventListener('submit',function(e){
+    e.preventDefault();
+    if(!q.querySelector(':checked')){q.querySelector('.form-err').textContent='Choose at least one answer, or skip this step.';return}
+    var a={horizon:checked(q,'horizon'),funding:checked(q,'funding'),worry:checked(q,'worry'),help:checked(q,'help')};
+    post(q,q.querySelector('.btn'),{name:'Property Check answers (EN)',email:email,phone:'',
+      message:'PROPERTY CHECK ANSWERS (EN)\nListing: '+link+'\nHorizon: '+a.horizon+'\nFunding: '+a.funding+'\nWorry: '+a.worry+'\nHelp: '+a.help},function(){
+      track('Property Check answers',{horizon:a.horizon,help:a.help});nextStep(form,box,email,link,a);
+    });
+  });
+}
+function nextStep(form,box,email,link,a){
+  var n=document.createElement('div');n.className='next';
+  if(a.horizon==='Just looking'){
+    say(box,'Thank you, Michał has your answers','While you wait, see what a finished report looks like.');
+    n.innerHTML='<a href="#report">Read a sample report</a>';
+  }else if(a.horizon==='Within 3 months'&&a.help!=='Only the report'){
+    say(box,'Would you like to talk to Michał?','You plan to buy soon, so a call may help. Leave your number and Michał will call you about this listing. The report will come by email either way.');
+    var id=form.dataset.place+'-phone';
+    n.innerHTML='<form novalidate><div class="field"><label for="'+id+'">Phone number with country code</label><input type="tel" id="'+id+'" name="phone" autocomplete="tel" placeholder="+44" aria-describedby="'+id+'-err"><p class="err" id="'+id+'-err" hidden></p></div><button type="submit" class="btn">Ask Michał to call me</button><p class="err form-err" role="alert"></p></form>';
+    var c=n.firstElementChild;
+    c.addEventListener('submit',function(e){
+      e.preventDefault();var v=c.phone.value.trim(),ok=/^\+?[\d\s().-]+$/.test(v)&&v.replace(/\D/g,'').length>=8;
+      fail(c.phone,ok?'':'Enter a phone number with the country code, for example +44 20 7946 0958');if(!ok){c.phone.focus();return}
+      post(c,c.querySelector('.btn'),{name:'Property Check call request (EN)',email:email,phone:v,message:'CALL REQUEST (EN)\nPhone: '+v+'\nListing: '+link},function(){
+        track('Property Check call',{place:form.dataset.place});say(box,'Michał will call you','He has your number and the link to the listing.');
+      });
+    });
+  }else{
+    say(box,'Thank you, Michał has your answers','Comparing a few properties? Send us the next listing too.');
+    n.innerHTML='<button type="button" class="btn">Check another listing</button>';
+    n.firstElementChild.addEventListener('click',function(){
+      form.reset();snapshot(form);form.querySelector('.step-two').hidden=true;form.querySelector('.step-one').hidden=false;
+      box.hidden=true;form.hidden=false;form.link.focus();
+    });
+  }
+  box.append(n);
 }
 var checked=function(f,n){var r=f.querySelector('[name='+n+']:checked');return r?r.value:'not given'};
 var mail=function(input){var ok=input.value.trim()&&input.checkValidity();fail(input,ok?'':'Enter an email address, for example name@example.com');if(!ok)input.focus();return ok};
@@ -463,8 +535,8 @@ document.querySelectorAll('.check-form').forEach(function(form){
     }
     if(!mail(form.email))return;
     send(form,two.querySelector('.btn'),{name:'Property Check (EN)',email:form.email.value.trim(),phone:'',
-      message:'PROPERTY CHECK (EN)\nListing: '+u.href+'\nTown: '+(form.town.value||'not given')+'\nHorizon: '+checked(form,'horizon')+'\nFunding: '+checked(form,'funding')+'\nForm: '+form.dataset.place},
-      'We have your listing','The report will come to '+form.email.value.trim()+'. If we cannot confirm the address, the report will say so.','Property Check sent');
+      message:'PROPERTY CHECK (EN)\nListing: '+u.href+'\nTown: '+(form.town.value||'not given')+'\nForm: '+form.dataset.place},
+      'We have your listing','The report will come to '+form.email.value.trim()+'. If we cannot confirm the address, the report will say so.','Property Check sent',function(d){askMore(form,d,form.email.value.trim(),u.href)});
   });
 });
 var talk=document.getElementById('talk-form');
