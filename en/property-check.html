@@ -108,9 +108,13 @@ mark{background:#FFD9CB;color:inherit;padding:1px 2px;border-radius:4px;box-deco
 .tab{min-height:56px;padding:12px 24px;border:1px solid var(--field);border-radius:999px;background:#fff;color:var(--head);font:400 18px/1.4 var(--fb);cursor:pointer;transition:transform .14s var(--ease)}
 .tab:active{transform:scale(.98)}
 .tab[aria-selected=true],.tab[aria-pressed=true]{border-color:var(--head);box-shadow:inset 0 0 0 1px var(--head);font-weight:500}
-.report{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:56px 64px;align-items:start}
-.block h3{margin-bottom:16px}
-.block>*+p,.block>p+*{margin-top:16px}
+/* Sample report: every row uses one grid, topic on the left and answer on the right */
+#h-report{max-width:none}
+.row{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:24px 72px;align-items:start;padding-block:48px;border-top:1px solid var(--line)}
+.row:first-child{border-top:0;padding-top:8px}
+.row h3+.small{margin-top:8px}
+.row.last{padding-block:0;border-top:0}
+.row.last .btn{grid-column:2;justify-self:start}
 .aerial{position:relative;border-radius:16px;overflow:hidden;background:#eee}
 .aerial img{width:100%}
 figcaption{margin-top:8px;color:var(--muted)}
@@ -119,27 +123,35 @@ figcaption{margin-top:8px;color:var(--muted)}
 .pin b{position:absolute;white-space:nowrap;background:#fff;color:var(--head);font:500 16px/1.5 var(--fb);padding:4px 12px;border-radius:999px}
 .pin .up{bottom:18px;left:-12px}
 .pin .down{top:18px;right:-12px}
-.findings>div{padding-block:16px;border-top:1px solid var(--line)}
-.findings>div:first-child{border-top:0;padding-top:0}
-.findings dt{color:var(--muted);margin-bottom:4px}
-.cost{border-top:1px solid var(--line);padding-top:16px;margin-top:0!important}
-.bar{position:relative;height:16px;border-radius:999px;background:var(--line);margin-block:24px}
+.facts{display:flex;flex-wrap:wrap;gap:16px 48px;margin-block:16px 24px;font-variant-numeric:tabular-nums}
+.facts dt,.findings dt{color:var(--muted)}
+.facts dd{color:var(--head);font-weight:500}
+.facts~p+p{margin-top:12px}
+.verdict{font:400 32px/1.3 var(--fh);letter-spacing:-.01em;color:var(--head);max-width:24ch;margin-bottom:12px;text-wrap:balance}
+.scale{position:relative;margin-block:32px;padding-block:64px;font-variant-numeric:tabular-nums}
+.tag{position:absolute;bottom:0;transform:translateX(-50%);text-align:center;white-space:nowrap;font-size:16px;line-height:1.5;color:var(--muted)}
+.tag b{display:block;font-weight:500;color:var(--head)}
+.tag.top{top:0;bottom:auto}
+.tag.low{left:0;transform:none;text-align:start}
+.tag.high{right:0;transform:none;text-align:end}
+.bar{position:relative;height:12px;border-radius:999px;background:var(--line)}
 .bar i{position:absolute;display:block}
 .band{top:0;bottom:0;background:#FFC9B5}
 .med{top:-6px;bottom:-6px;width:3px;margin-left:-1px;background:var(--head)}
-.ask{top:-4px;width:24px;height:24px;margin-left:-12px;border-radius:50%;background:var(--orange);border:3px solid #fff;box-shadow:0 0 0 1px var(--head)}
-.figures{display:grid;grid-template-columns:1fr 1fr;gap:16px 24px;font-variant-numeric:tabular-nums}
-.figures dt{color:var(--muted);display:flex;align-items:center;gap:8px}
-.figures dd{color:var(--head);font-weight:500}
-.k{flex:none;width:14px;height:14px;border-radius:50%}
-.k-ask{background:var(--orange)}.k-med{width:3px;border-radius:0;background:var(--head)}.k-band{border-radius:4px;background:#FFC9B5}
-.sales{width:100%;border-collapse:collapse;margin-top:24px;font-variant-numeric:tabular-nums}
-.sales caption{text-align:start;font-weight:500;color:var(--head);margin-bottom:8px}
+.ask{top:-6px;width:24px;height:24px;margin-left:-12px;border-radius:50%;background:var(--orange);border:3px solid #fff;box-shadow:0 0 0 1px var(--head)}
+summary{display:inline-block;padding-block:10px;font-weight:500;color:var(--head);text-decoration:underline;text-underline-offset:4px;cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.sales{width:100%;border-collapse:collapse;margin-top:8px;font-variant-numeric:tabular-nums}
 .sales th,.sales td{text-align:end;padding:8px 0;border-top:1px solid var(--line);font-weight:400;white-space:nowrap}
-.sales th{color:var(--muted)}
+.sales thead th{border-top:0;color:var(--muted)}
 .sales th:first-child,.sales td:first-child{text-align:start}
-.questions li{padding-block:16px;border-top:1px solid var(--line)}
-.questions li:first-child{border-top:0;padding-top:0}
+.findings>div{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,5fr);gap:4px 24px;padding-block:20px;border-top:1px solid var(--line)}
+.findings dt{line-height:28.8px}
+.questions li{padding-block:20px;border-top:1px solid var(--line)}
+.findings>div:first-child,.questions li:first-child{border-top:0;padding-top:0}
+.findings>div:last-child,.questions li:last-child{padding-bottom:0}
+.questions .en{color:var(--head)}
 .questions .small{margin-top:4px}
 
 .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px}
@@ -151,7 +163,7 @@ figcaption{margin-top:8px;color:var(--muted)}
 .rating{border-top:1px solid var(--line);margin-block:56px;padding-top:56px}
 .reviews{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 48px;margin-block:24px}
 .reviews .small{margin-top:8px}
-.after{margin-top:56px;text-decoration:none}
+.btn{text-decoration:none}
 .steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:48px}
 .steps h3{margin-bottom:12px}
 
@@ -167,11 +179,13 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px 
 @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}
 .step-two{animation:open .28s var(--ease)}@keyframes open{from{opacity:0;transform:translateY(-8px)}}}
 @media (prefers-reduced-motion:reduce){.btn,.tab{transition:none}}
-@media (max-width:1000px){.wrap{padding-inline:32px}.hero,.report,.contact .wrap{grid-template-columns:minmax(0,1fr);gap:48px}.contact .wrap{gap:32px}.people{grid-template-columns:1fr 1fr}.reviews{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:minmax(0,1fr);gap:32px}.stats{grid-template-columns:1fr 1fr}}
-@media (max-width:700px){.wrap{padding-inline:24px}section{padding-block:56px}section:first-child{padding-top:32px}h1{font-size:36px}h2,.stat b{font-size:28px}h3,.h3{font-size:20px}
+@media (max-width:1000px){.wrap{padding-inline:32px}.hero,.contact .wrap{grid-template-columns:minmax(0,1fr);gap:48px}.contact .wrap{gap:32px}.people{grid-template-columns:1fr 1fr}.reviews{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:minmax(0,1fr);gap:32px}.stats{grid-template-columns:1fr 1fr}}
+@media (max-width:1000px){.row{gap:24px 40px}}
+@media (max-width:760px){.row{grid-template-columns:minmax(0,1fr);padding-block:40px}.row.last .btn{grid-column:1;justify-self:stretch}.findings>div{grid-template-columns:minmax(0,1fr)}.facts{gap:12px 32px}}
+@media (max-width:700px){.verdict{font-size:28px}.wrap{padding-inline:24px}section{padding-block:56px}section:first-child{padding-top:32px}h1{font-size:36px}h2,.stat b{font-size:28px}h3,.h3{font-size:20px}
 nav{display:none}header img{height:48px}header .wrap{padding-block:12px}.lead{margin:16px 0 24px}.btn{width:100%}.people{gap:32px 16px}.voice{margin-top:24px}.sheet{padding:24px}
 .stats{gap:24px 16px}.tab{padding-inline:18px}}
-@media (max-width:350px){.wrap{padding-inline:20px}.figures{grid-template-columns:1fr}.sales th,.sales td{white-space:normal}}
+@media (max-width:350px){.wrap{padding-inline:20px}.sales th,.sales td{white-space:normal}}
 @media (forced-colors:active){.choice input:checked+span,.tab[aria-selected=true],.tab[aria-pressed=true]{outline:2px solid Highlight}}
 </style>
 <script async src="https://plausible.io/js/pa-wqR0HH6H8YmZ7Otkw3OAK.js"></script>
@@ -273,66 +287,70 @@ nav{display:none}header img{height:48px}header .wrap{padding-block:12px}.lead{ma
         <button class="tab" role="tab" id="tab-papon" aria-controls="panel-papon" aria-selected="false" tabindex="-1">Rue J.-P. Papon, €360,000</button>
       </div>
       <div class="report" role="tabpanel" id="panel-hugo" aria-labelledby="tab-hugo" tabindex="0">
-          <div class="block">
-            <h3>Address and surroundings</h3>
-            <figure><div class="aerial"><img src="/en/img/aerial-hugo.webp" alt="Aerial view of Boulevard Victor Hugo in Nice" width="800" height="500" loading="lazy"></div><figcaption class="small">Aerial photo: IGN, BD ORTHO</figcaption></figure>
-            <p><strong>Boulevard Victor Hugo, central Nice.</strong> One apartment in the national energy register (ADEME) matches the listing: 28 m², energy rating D, summer comfort rated insufficient.</p>
+        <div class="row">
+          <figure><div class="aerial"><img src="/en/img/aerial-hugo.webp" alt="Aerial view of Boulevard Victor Hugo in Nice" width="800" height="500" loading="lazy"></div><figcaption class="small">Aerial photo: IGN, BD ORTHO</figcaption></figure>
+          <div>
+            <h3>Boulevard Victor Hugo, central Nice</h3>
+            <dl class="facts"><div><dt>Asking price</dt><dd>€279,000</dd></div><div><dt>With notary fees and tax (7–8%)</dt><dd>€298,530–301,320</dd></div><div><dt>Registered area</dt><dd>28 m²</dd></div></dl>
+            <p>One apartment in the national energy register (ADEME) matches the listing: 28 m², energy rating D, summer comfort rated insufficient.</p>
             <p class="small">House numbers are hidden on this page. Your own report gives the full address, with links to the 3D view and Street View.</p>
           </div>
-          <div class="block">
-            <h3>What the advert means for a buyer</h3>
-            <dl class="findings"><div><dt>“35 m²”</dt><dd>The legal Carrez area is 28 m². The price is €9,964 per m², not €7,971.</dd></div><div><dt>“Lift”</dt><dd>The lift stops at the fourth floor, one floor below the apartment.</dd></div><div><dt>Short-term rental not banned in the building</dt><dd>Nice still requires a municipal change-of-use permit (<span lang="fr">changement d’usage</span>) before a second home can be let short-term.</dd></div></dl>
-            <p class="cost">Price with notary fees and transfer tax (7⁠–⁠8%): <strong>€298,530–301,320</strong></p>
-          </div>
-          <div class="block">
-            <h3>Recorded sale prices nearby, per m²</h3>
-            <p>50 apartments of 18–39 m² sold within 350 m, January to June 2026. This listing asks 47% more per m² than the median. The sales include unrenovated apartments, so part of the gap may reflect the renovation.</p>
-            <div class="bar" role="img" aria-label="Price per square metre. Lowest €2,632, median €6,793, highest €13,056. This listing €9,964."><i class="band" style="left:29.2%;width:20.3%"></i><i class="med" style="left:39.9%"></i><i class="ask" style="left:70.3%"></i></div>
-            <dl class="figures">
-              <div><dt><i class="k k-ask"></i>This listing</dt><dd>€9,964</dd></div>
-              <div><dt><i class="k k-med"></i>Median</dt><dd>€6,793</dd></div>
-              <div><dt><i class="k k-band"></i>Middle half of sales</dt><dd>€5,681–7,792</dd></div>
-              <div><dt>Lowest and highest</dt><dd>€2,632–13,056</dd></div>
-            </dl>
-            <table class="sales"><caption>Latest four recorded sales in this building</caption><thead><tr><th scope="col">Date</th><th scope="col">Size</th><th scope="col">Price</th><th scope="col">Per m²</th></tr></thead><tbody><tr><td>Oct 2025</td><td>21 m²</td><td>€190,800</td><td>€8,933</td></tr><tr><td>Sep 2025</td><td>119 m²</td><td>€850,000</td><td>€7,173</td></tr><tr><td>Sep 2025</td><td>84 m²</td><td>€585,000</td><td>€7,004</td></tr><tr><td>Jan 2025</td><td>84 m²</td><td>€440,000</td><td>€5,268</td></tr></tbody></table>
-            <p class="small">Source: DVF, the sales data published by the French tax administration.</p>
-          </div>
-          <div class="block">
-            <h3>Questions for the agency, in French</h3>
-            <ol class="questions"><li><p lang="fr">Pouvez-vous nous transmettre le certificat de mesurage Loi Carrez ?</p><p class="small">Could you send us the Carrez area certificate?</p></li><li><p lang="fr">L’installation du WC sanibroyeur a-t-elle été autorisée par la copropriété ?</p><p class="small">Did the co-owners authorise the macerator toilet?</p></li><li><p lang="fr">Un changement d’usage a-t-il déjà été accordé pour ce lot ?</p><p class="small">Has a change-of-use permit already been granted for this apartment?</p></li></ol>
+        </div>
+        <div class="row">
+          <div><h3>Is the price fair?</h3><p class="small">50 apartments of 18–39 m² sold within 350 m between January and June 2026. Source: DVF, French tax administration.</p></div>
+          <div>
+            <p class="verdict">47% more per m² than the median sale nearby</p>
+            <p>Some of those apartments were unrenovated, so part of the gap may reflect the renovation.</p>
+            <div class="scale" role="img" aria-label="Price per square metre. Lowest €2,632, median €6,793, highest €13,056. This listing €9,964.">
+              <span class="tag top" style="left:39.9%">Median<b>€6,793</b></span><span class="tag top" style="left:70.3%">This listing<b>€9,964</b></span>
+              <div class="bar"><i class="band" style="left:29.2%;width:20.3%"></i><i class="med" style="left:39.9%"></i><i class="ask" style="left:70.3%"></i></div>
+              <span class="tag low">Lowest<b>€2,632</b></span><span class="tag" style="left:39.4%">Half of sales<b>€5,681–7,792</b></span><span class="tag high">Highest<b>€13,056</b></span>
+            </div>
+            <details><summary>See the latest four recorded sales in this building</summary><table class="sales"><caption class="vh">Latest four recorded sales in this building</caption><thead><tr><th scope="col">Date</th><th scope="col">Size</th><th scope="col">Price</th><th scope="col">Per m²</th></tr></thead><tbody><tr><td>Oct 2025</td><td>21 m²</td><td>€190,800</td><td>€8,933</td></tr><tr><td>Sep 2025</td><td>119 m²</td><td>€850,000</td><td>€7,173</td></tr><tr><td>Sep 2025</td><td>84 m²</td><td>€585,000</td><td>€7,004</td></tr><tr><td>Jan 2025</td><td>84 m²</td><td>€440,000</td><td>€5,268</td></tr></tbody></table></details>
           </div>
         </div>
+        <div class="row">
+          <h3>What the advert means for you</h3>
+          <dl class="findings"><div><dt>“35 m²”</dt><dd>The legal Carrez area is 28 m². The price is €9,964 per m², not €7,971.</dd></div><div><dt>“Lift”</dt><dd>The lift stops at the fourth floor, one floor below the apartment.</dd></div><div><dt>Short-term rental not banned in the building</dt><dd>Nice still requires a municipal change-of-use permit (<span lang="fr">changement d’usage</span>) before a second home can be let short-term.</dd></div></dl>
+        </div>
+        <div class="row">
+          <div><h3>What to ask the agency</h3><p class="small">Your report includes the questions in French, ready to send.</p></div>
+          <ol class="questions"><li><p class="en">Could you send us the Carrez area certificate?</p><p class="small" lang="fr">Pouvez-vous nous transmettre le certificat de mesurage Loi Carrez ?</p></li><li><p class="en">Did the co-owners authorise the macerator toilet?</p><p class="small" lang="fr">L’installation du WC sanibroyeur a-t-elle été autorisée par la copropriété ?</p></li><li><p class="en">Has a change-of-use permit already been granted for this apartment?</p><p class="small" lang="fr">Un changement d’usage a-t-il déjà été accordé pour ce lot ?</p></li></ol>
+        </div>
+      </div>
       <div class="report" role="tabpanel" id="panel-papon" aria-labelledby="tab-papon" tabindex="0" hidden>
-          <div class="block">
-            <h3>Address and surroundings</h3>
-            <figure><div class="aerial"><img src="/en/img/aerial-papon.webp" alt="Aerial view of Rue Jean-Pierre Papon with the apartment building and the hotel site marked" width="800" height="500" loading="lazy"><span class="pin" style="left:57%;top:49.2%"><b class="up">Apartment</b></span><span class="pin hot" style="left:43%;top:50.8%"><b class="down">Hotel site</b></span></div><figcaption class="small">Aerial photo: IGN, BD ORTHO</figcaption></figure>
-            <p><strong>Rue Jean-Pierre Papon, Port district, Nice.</strong> One apartment in the national energy register (ADEME) matches the listing: 43.8 m², third floor, energy rating A.</p>
+        <div class="row">
+          <figure><div class="aerial"><img src="/en/img/aerial-papon.webp" alt="Aerial view of Rue Jean-Pierre Papon with the apartment building and the hotel site marked" width="800" height="500" loading="lazy"><span class="pin" style="left:57%;top:49.2%"><b class="up">Apartment</b></span><span class="pin hot" style="left:43%;top:50.8%"><b class="down">Hotel site</b></span></div><figcaption class="small">Aerial photo: IGN, BD ORTHO</figcaption></figure>
+          <div>
+            <h3>Rue Jean-Pierre Papon, Port district, Nice</h3>
+            <dl class="facts"><div><dt>Asking price</dt><dd>€360,000</dd></div><div><dt>With notary fees and tax (7–8%)</dt><dd>€385,200–388,800</dd></div><div><dt>Registered area</dt><dd>43.8 m²</dd></div></dl>
+            <p>One apartment in the national energy register (ADEME) matches the listing: 43.8 m², third floor, energy rating A.</p>
             <p class="small">House numbers are hidden on this page. Your own report gives the full address, with links to the 3D view and Street View.</p>
           </div>
-          <div class="block">
-            <h3>What the advert means for a buyer</h3>
-            <dl class="findings"><div><dt>“South-west terrace”</dt><dd>A hotel with six floors above ground level is being built about 25 m away, on the terrace side of the street. The developer plans to open it in 2027. Check the view and the afternoon sun on site.</dd></div><div><dt>“Built in 2017”</dt><dd>The ten-year structural warranty ends in 2027. Ask whether the co-owners have commissioned a final audit and reported any defects.</dd></div><div><dt>No parking or cellar mentioned</dt><dd>The building has an underground garage. Ask whether a space or a cellar is included in the price.</dd></div></dl>
-            <p class="cost">Price with notary fees and transfer tax (7⁠–⁠8%): <strong>€385,200–388,800</strong></p>
-          </div>
-          <div class="block">
-            <h3>Recorded sale prices nearby, per m²</h3>
-            <p>61 apartments of 29–61 m² sold within 350 m, January to June 2026. This listing asks 38% more per m² than the median. The sales include older buildings, so part of the gap may reflect a 2017 building with an A energy rating.</p>
-            <div class="bar" role="img" aria-label="Price per square metre. Lowest €2,439, median €5,937, highest €10,761. This listing €8,219."><i class="band" style="left:32.0%;width:21.4%"></i><i class="med" style="left:42.0%"></i><i class="ask" style="left:69.5%"></i></div>
-            <dl class="figures">
-              <div><dt><i class="k k-ask"></i>This listing</dt><dd>€8,219</dd></div>
-              <div><dt><i class="k k-med"></i>Median</dt><dd>€5,937</dd></div>
-              <div><dt><i class="k k-band"></i>Middle half of sales</dt><dd>€5,100–6,883</dd></div>
-              <div><dt>Lowest and highest</dt><dd>€2,439–10,761</dd></div>
-            </dl>
-            <table class="sales"><caption>Latest four recorded sales on this street</caption><thead><tr><th scope="col">Date</th><th scope="col">Size</th><th scope="col">Price</th><th scope="col">Per m²</th></tr></thead><tbody><tr><td>Jun 2026</td><td>42 m²</td><td>€340,000</td><td>€8,095</td></tr><tr><td>Jun 2026</td><td>65 m²</td><td>€370,000</td><td>€5,692</td></tr><tr><td>Apr 2026</td><td>66 m²</td><td>€265,000</td><td>€4,015</td></tr><tr><td>Nov 2025</td><td>41 m²</td><td>€280,000</td><td>€6,816</td></tr></tbody></table>
-            <p class="small">Source: DVF, the sales data published by the French tax administration.</p>
-          </div>
-          <div class="block">
-            <h3>Questions for the agency, in French</h3>
-            <ol class="questions"><li><p lang="fr">L’appartement a-t-il un vis-à-vis direct avec le chantier de l’immeuble R+6 en face ?</p><p class="small">Does the apartment directly face the building site across the street?</p></li><li><p lang="fr">Une cave ou un stationnement en sous-sol sont-ils inclus dans la vente ?</p><p class="small">Is a cellar or an underground parking space included in the sale?</p></li><li><p lang="fr">Un audit de fin de garantie décennale figure-t-il dans les trois derniers procès-verbaux d’assemblée générale ?</p><p class="small">Do the last three co-owners’ meeting minutes mention an end-of-warranty audit?</p></li></ol>
+        </div>
+        <div class="row">
+          <div><h3>Is the price fair?</h3><p class="small">61 apartments of 29–61 m² sold within 350 m between January and June 2026. Source: DVF, French tax administration.</p></div>
+          <div>
+            <p class="verdict">38% more per m² than the median sale nearby</p>
+            <p>Some of those buildings are older, so part of the gap may reflect a 2017 building with an A energy rating.</p>
+            <div class="scale" role="img" aria-label="Price per square metre. Lowest €2,439, median €5,937, highest €10,761. This listing €8,219.">
+              <span class="tag top" style="left:42.0%">Median<b>€5,937</b></span><span class="tag top" style="left:69.5%">This listing<b>€8,219</b></span>
+              <div class="bar"><i class="band" style="left:32.0%;width:21.4%"></i><i class="med" style="left:42.0%"></i><i class="ask" style="left:69.5%"></i></div>
+              <span class="tag low">Lowest<b>€2,439</b></span><span class="tag" style="left:42.7%">Half of sales<b>€5,100–6,883</b></span><span class="tag high">Highest<b>€10,761</b></span>
+            </div>
+            <details><summary>See the latest four recorded sales on this street</summary><table class="sales"><caption class="vh">Latest four recorded sales on this street</caption><thead><tr><th scope="col">Date</th><th scope="col">Size</th><th scope="col">Price</th><th scope="col">Per m²</th></tr></thead><tbody><tr><td>Jun 2026</td><td>42 m²</td><td>€340,000</td><td>€8,095</td></tr><tr><td>Jun 2026</td><td>65 m²</td><td>€370,000</td><td>€5,692</td></tr><tr><td>Apr 2026</td><td>66 m²</td><td>€265,000</td><td>€4,015</td></tr><tr><td>Nov 2025</td><td>41 m²</td><td>€280,000</td><td>€6,816</td></tr></tbody></table></details>
           </div>
         </div>
-      <a class="btn after" href="#contact">Check your listing</a>
+        <div class="row">
+          <h3>What the advert means for you</h3>
+          <dl class="findings"><div><dt>“South-west terrace”</dt><dd>A hotel with six floors above ground level is being built about 25 m away, on the terrace side of the street. The developer plans to open it in 2027. Check the view and the afternoon sun on site.</dd></div><div><dt>“Built in 2017”</dt><dd>The ten-year structural warranty ends in 2027. Ask whether the co-owners have commissioned a final audit and reported any defects.</dd></div><div><dt>No parking or cellar mentioned</dt><dd>The building has an underground garage. Ask whether a space or a cellar is included in the price.</dd></div></dl>
+        </div>
+        <div class="row">
+          <div><h3>What to ask the agency</h3><p class="small">Your report includes the questions in French, ready to send.</p></div>
+          <ol class="questions"><li><p class="en">Does the apartment directly face the building site across the street?</p><p class="small" lang="fr">L’appartement a-t-il un vis-à-vis direct avec le chantier de l’immeuble R+6 en face ?</p></li><li><p class="en">Is a cellar or an underground parking space included in the sale?</p><p class="small" lang="fr">Une cave ou un stationnement en sous-sol sont-ils inclus dans la vente ?</p></li><li><p class="en">Do the last three co-owners’ meeting minutes mention an end-of-warranty audit?</p><p class="small" lang="fr">Un audit de fin de garantie décennale figure-t-il dans les trois derniers procès-verbaux d’assemblée générale ?</p></li></ol>
+        </div>
+      </div>
+      <div class="row last"><a class="btn" href="#contact">Check your listing</a></div>
     </div>
   </section>
 
