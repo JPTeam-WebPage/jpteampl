@@ -72,10 +72,20 @@ fieldset{border:0;margin-bottom:24px;min-width:0}
 .voice img{flex:none;width:64px;height:64px;border-radius:50%}
 .voice figcaption{margin-top:4px}
 blockquote{color:var(--head);text-wrap:pretty}
-.case h2{margin:24px 0 12px}
-.case p+p{margin-top:8px}
-.case>a{display:inline-block;padding-block:12px;font-weight:500;color:var(--head)}
-.case .credit{margin-top:4px}
+.trust{display:flex;align-items:center;gap:16px;margin-top:24px}
+.faces{display:flex;flex:none}
+.faces img{width:48px;height:48px;border-radius:50%;border:2px solid #fff}
+.faces img+img{margin-inline-start:-12px}
+.trust p{font-size:16px;line-height:1.5;color:var(--head)}
+.sheet{border:1px solid var(--line);border-radius:16px;padding:32px;background:#fff;box-shadow:0 24px 56px rgba(17,17,17,.12)}
+.sheet-top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-bottom:16px;margin-bottom:24px;border-bottom:1px solid var(--line);font-size:16px;color:var(--muted)}
+.sheet-top img{height:40px;width:auto}
+.sheet ul{margin-top:24px}
+.sheet li{padding-block:16px;border-top:1px solid var(--line)}
+.sheet li:last-child{padding-bottom:0}
+.found{color:var(--head);font-weight:500;margin-block:4px}
+mark{background:#FFD9CB;color:inherit;padding:1px 2px;border-radius:4px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.sheet-link{display:inline-block;margin-top:24px;padding-block:8px;font-weight:500;color:var(--head)}
 
 .tabs{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:32px}
 .tab{min-height:56px;padding:12px 24px;border:1px solid var(--field);border-radius:999px;background:#fff;color:var(--head);font:400 18px/1.4 var(--fb);cursor:pointer;transition:transform .14s var(--ease)}
@@ -142,7 +152,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px 
 @media (prefers-reduced-motion:reduce){.btn,.tab{transition:none}}
 @media (max-width:1000px){.wrap{padding-inline:32px}.hero,.report,.contact .wrap{grid-template-columns:minmax(0,1fr);gap:48px}.contact .wrap{gap:32px}.people{grid-template-columns:1fr 1fr}.reviews{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:minmax(0,1fr);gap:32px}.stats{grid-template-columns:1fr 1fr}}
 @media (max-width:700px){.wrap{padding-inline:24px}section{padding-block:56px}section:first-child{padding-top:32px}h1{font-size:36px}h2,.stat b{font-size:28px}h3,.h3{font-size:20px}
-nav{display:none}header img{height:48px}header .wrap{padding-block:12px}.lead{margin:16px 0 24px}.btn{width:100%}.people{gap:32px 16px}.voice{margin-top:24px}
+nav{display:none}header img{height:48px}header .wrap{padding-block:12px}.lead{margin:16px 0 24px}.btn{width:100%}.people{gap:32px 16px}.voice{margin-top:24px}.sheet{padding:24px}
 .stats{gap:24px 16px}.tab{padding-inline:18px}}
 @media (max-width:350px){.wrap{padding-inline:20px}.figures{grid-template-columns:1fr}.sales th,.sales td{white-space:normal}}
 @media (forced-colors:active){.choice input:checked+span,.tab[aria-selected=true],.tab[aria-pressed=true]{outline:2px solid Highlight}}
@@ -160,8 +170,8 @@ nav{display:none}header img{height:48px}header .wrap{padding-block:12px}.lead{ma
   <section aria-labelledby="h1">
     <div class="wrap hero">
       <div>
-        <h1 id="h1">See what a French Riviera listing <strong>leaves out</strong></h1>
-        <p class="lead">Paste the link before you book a flight. We look for the building, check what stands around it and compare the price with recorded sales nearby.</p>
+        <h1 id="h1">The advert mentioned the terrace, <strong>not the hotel going up opposite</strong></h1>
+        <p class="lead">Send us the listing you are considering. We email you a free report on the building, the price and what the advert leaves out.</p>
         <form class="check-form" data-place="hero" novalidate>
           <div class="field">
             <label for="hero-link">Link to the listing</label>
@@ -185,25 +195,26 @@ nav{display:none}header img{height:48px}header .wrap{padding-block:12px}.lead{ma
               <fieldset><legend>How would you pay? (optional)</legend><div class="choices"><label class="choice"><input type="radio" name="funding" value="Cash"><span>Cash</span></label><label class="choice"><input type="radio" name="funding" value="Mortgage"><span>Mortgage</span></label></div></fieldset>
               <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
               <button type="submit" class="btn">Email me the report</button>
+              <p class="note">No phone number needed, and we do not contact the selling agency. <a href="/polityka-prywatnosci">Privacy policy (in Polish)</a></p>
             </div>
           </div>
-          <p class="note">Free. No phone number needed, and we do not contact the selling agency. <a href="/polityka-prywatnosci">Privacy policy (in Polish)</a></p>
           <p class="err form-err" role="alert"></p>
         </form>
         <div class="done" tabindex="-1" hidden></div>
-        <figure class="voice">
-          <img src="/en/img/slawomir-face.webp" alt="Sławomir Skomiał" width="160" height="160">
-          <div><blockquote>“He advises, makes suggestions and does not push properties on you.”</blockquote>
-          <figcaption>Łukasz Wieczorek about Sławomir Skomiał. <a href="https://www.google.com/maps/place/Pedersen+Jens/@43.4311582,6.78003,670m/data=!4m8!3m7!1s0x12ce978f481ac417:0xe62de45365a60c7f!8m2!3d43.4311582!4d6.78003!9m1!1b1!16s%2Fg%2F1td8vdm9" target="_blank" rel="noopener">Rated 5.0 on Google</a></figcaption></div>
-        </figure>
+        <div class="trust"><div class="faces"><img src="/en/img/michal-face.webp" alt="" width="160" height="160"><img src="/en/img/slawomir-face.webp" alt="" width="160" height="160"><img src="/en/img/jens-face.webp" alt="" width="160" height="160"><img src="/en/img/dorte-face.webp" alt="" width="160" height="160"></div><p><a href="https://www.google.com/maps/place/Pedersen+Jens/@43.4311582,6.78003,670m/data=!4m8!3m7!1s0x12ce978f481ac417:0xe62de45365a60c7f!8m2!3d43.4311582!4d6.78003!9m1!1b1!16s%2Fg%2F1td8vdm9" target="_blank" rel="noopener">5.0 on Google</a><br>200+ completed transactions</p></div>
       </div>
-      <div class="case">
-        <div class="aerial"><img src="/en/img/aerial-papon.webp" alt="Aerial view of Rue Jean-Pierre Papon in Nice with the advertised apartment and the hotel site across the street marked" width="800" height="500"><span class="pin" style="left:57%;top:49.2%"><b class="up">Apartment</b></span><span class="pin hot" style="left:43%;top:50.8%"><b class="down">Hotel site</b></span></div>
-        <h2 class="h3">This advert did not mention the hotel being built across the street</h2>
-        <p>An apartment in Nice, on sale for €360,000 with a south-west terrace. Six floors are going up about 25 m away, on the terrace side.</p>
-        <p>The price is also 38% above the median of recorded sales nearby.</p>
-        <a href="#report">Read the report on this apartment</a>
-        <p class="small credit">Aerial photo: IGN, BD ORTHO</p>
+      <div>
+        <div class="sheet">
+          <div class="sheet-top"><img src="/logo-navbar.png" alt=""><span>Property Check report</span></div>
+          <h2 class="h3">Rue Jean-Pierre Papon, Nice</h2>
+          <p class="small">Two rooms, 44 m², on sale for €360,000</p>
+          <ul>
+            <li><p class="small">The advert says “south-west terrace”</p><p class="found"><mark>A six-floor hotel is being built about 25 m away</mark>, on the terrace side</p><p class="small">Source: developer’s press release</p></li>
+            <li><p class="small">The advert says €360,000</p><p class="found">That is <mark>38% more per m²</mark> than the median sale nearby</p><p class="small">Source: 61 sales recorded by the French tax administration</p></li>
+            <li><p class="small">The advert says “built in 2017”</p><p class="found">The ten-year structural warranty <mark>ends in 2027</mark></p><p class="small">Source: French Civil Code</p></li>
+          </ul>
+        </div>
+        <a class="sheet-link" href="#report">Read the full report</a>
       </div>
     </div>
   </section>
